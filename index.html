@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nikit Engineers — Automated welding systems engineered for the application</title>
+<meta name="description" content="Nikit Engineers, welding since 1977. Automated welding systems for data centre cooling, BESS containers, hose, oil & gas, semiconductor, hydraulic, HVAC and more. 1200+ machines, 13 countries.">
+<meta name="theme-color" content="#ffd21f">
+<meta property="og:title" content="Nikit Engineers — Engineered for the application">
+<meta property="og:description" content="Pick your application and see every Nikit welding system it needs. Welding since 1977.">
+<meta property="og:image" content="https://nikit.tech/img/Pipe-Spool-Welder.jpg">
+<meta property="og:url" content="https://nikit.tech/">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+ --y:#ffd21f;--y2:#ffdc4d;
+ --ink:#111214;--night:#0c0d0f;--card:#15171b;--card2:#1b1e23;--edge:#262a30;--edge2:#353a42;--mist:#a7abb3;--mist2:#7d828b;
+ --page:#ffffff;--paper:#f6f5f0;--line:#e4e3dc;--axis:#c9c8c0;--soft:#5f6168;--faint:#8b8d93;
+ --good:#1fa553;--ease:cubic-bezier(.2,.8,.2,1);
+ --disp:Oxanium,"Segoe UI",system-ui,sans-serif;--body:"Instrument Sans",system-ui,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.num{font-family:var(--disp);font-weight:700;line-height:1.04;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(32px,4.2vw,58px);text-wrap:balance}
+p{margin:0}.soft{color:var(--soft)}
+img{max-width:100%;display:block}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+.in{max-width:1720px;margin:auto;padding-inline:clamp(16px,4.5vw,80px)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.dk :focus-visible{outline-color:var(--y)}
+.eye{display:inline-block;font:700 13px/1 var(--body);letter-spacing:.2em;text-transform:uppercase}
+.dk .eye{color:var(--y)}
+.y{color:var(--y)}
+.hl{background:linear-gradient(transparent 60%,var(--y) 60%);padding:0 .06em}
+.chipw{background:var(--ink);color:var(--y);padding:0 .14em;border-radius:.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* ===== top bar ===== */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(255,210,31,.92);backdrop-filter:blur(12px) saturate(140%);-webkit-backdrop-filter:blur(12px) saturate(140%);transition:box-shadow .3s}
+.top.sc{box-shadow:0 1px 0 rgba(17,18,20,.12),0 10px 30px -18px rgba(17,18,20,.35)}
+.bar{display:flex;gap:14px 24px;align-items:center;justify-content:space-between;padding-block:14px;position:relative}
+.logo{display:block;background:#fff;border-radius:12px;padding:9px 14px;box-shadow:0 1px 0 rgba(0,0,0,.08);transition:transform .25s var(--ease)}
+.logo:hover{transform:translateY(-1px)}
+.logo img{height:32px;width:auto}
+nav.nav{display:flex;align-items:center;gap:4px}
+nav.nav a{font:600 15px/1 var(--body);text-decoration:none;padding:12px 13px;border-radius:10px;transition:background .25s}
+nav.nav a:hover,nav.nav a.on{background:rgba(17,18,20,.09)}
+.cta{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--y);font:600 15px/1 var(--body);text-decoration:none;border:0;border-radius:12px;padding:15px 20px;min-height:48px;transition:transform .2s var(--ease),background .25s}
+.cta:hover{transform:translateY(-2px);background:#000}
+.cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,210,31,.35),transparent);transform:skewX(-18deg);animation:shine 3.4s 1.4s infinite}
+.cta .ar{transition:transform .25s var(--ease)}.cta:hover .ar{transform:translate(3px,-3px)}
+@keyframes shine{35%,100%{left:130%}}
+.ghost{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--ink);border-radius:12px;padding:13px 18px;min-height:48px;font:600 15px/1 var(--body);text-decoration:none;background:none;transition:background .25s,transform .2s var(--ease)}
+.ghost:hover{background:rgba(17,18,20,.08);transform:translateY(-2px)}
+nav.nav .cta{margin-left:8px;padding:13px 18px;min-height:44px}
+.menu{display:none;background:rgba(17,18,20,.08);border:0;border-radius:10px;width:48px;height:48px}
+.menu span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto}
+@media(max-width:1000px){nav.nav{display:none;position:absolute;top:calc(100% + 6px);left:0;right:0;flex-direction:column;align-items:stretch;background:var(--ink);border-radius:16px;padding:10px;gap:2px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+ nav.nav.open{display:flex}nav.nav a{color:#fff;font-size:18px;padding:16px}nav.nav a:hover,nav.nav a.on{background:rgba(255,255,255,.08)}nav.nav .cta{background:var(--y);color:var(--ink);margin:8px 0 0}.menu{display:block}}
+
+/* ===== views ===== */
+.view{animation:viewIn .6s var(--ease) both}
+@keyframes viewIn{from{opacity:0;transform:translateY(16px)}}
+
+/* ===== yellow hero ===== */
+.hero{background:var(--y);position:relative;overflow:hidden;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:10px;background:repeating-linear-gradient(-45deg,var(--ink) 0 14px,transparent 14px 28px)}
+.glow{position:absolute;width:1000px;height:1000px;left:-500px;top:-500px;pointer-events:none;z-index:-1;background:radial-gradient(closest-side,rgba(255,255,255,.55),transparent);transform:translate(70vw,280px);transition:transform 1s var(--ease)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px 40px;align-items:center;padding-block:clamp(26px,4vw,52px) clamp(48px,5vw,72px)}
+@media(max-width:980px){.stage{grid-template-columns:1fr}}
+.live{display:inline-flex;align-items:center;gap:10px;font:600 14px/1.2 var(--body);background:rgba(255,255,255,.55);border-radius:999px;padding:8px 14px 8px 12px}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--ink);position:relative;flex:none}
+.live i::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--ink);animation:ping 2.2s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.7}80%,to{transform:scale(3.2);opacity:0}}
+h1{font-size:clamp(46px,6.8vw,96px);line-height:.93;letter-spacing:-.03em;margin:22px 0 22px;text-wrap:balance}
+h1 span{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.07em}
+h1 b{display:inline-block;font-weight:inherit;animation:word .8s var(--ease) both;animation-delay:calc(var(--i)*70ms + .08s)}
+h1 .chipw{padding:0 .12em}
+@keyframes word{from{transform:translateY(108%)}}
+.lede{font-size:clamp(17px,1.4vw,19px);max-width:34em;color:#2b2a22}
+.count{display:flex;align-items:flex-end;gap:16px;margin:28px 0 16px}
+.count .num{font-size:clamp(72px,8.6vw,120px);line-height:.82;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.count p{font:600 17px/1.3 var(--body);padding-bottom:6px}.count p small{display:block;font-weight:500;font-size:14px;color:#4a4734;margin-top:4px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;background:rgba(17,18,20,.07);border-radius:16px;padding:6px;max-width:640px}
+.seg button{font:600 14.5px/1 var(--body);background:none;border:0;border-radius:11px;min-height:42px;padding:0 14px;color:var(--ink);transition:background .25s,color .25s,transform .15s;display:inline-flex;align-items:center;gap:6px}
+.seg button:hover,.seg button:focus-visible{background:var(--ink);color:var(--y)}.seg button:active{transform:scale(.95)}
+.seg button i{font-style:normal;font-size:12px;opacity:.6}
+.seg-note{font-size:13.5px;color:#4a4734;margin-top:10px}
+#scene{display:block;width:100%;max-width:660px;margin:auto;overflow:visible}
+#scene text{fill:var(--ink);font:600 16px var(--body);text-anchor:middle}
+#scene .n{font:800 34px var(--disp)}#scene .s{font-size:13px;fill:#4a4734;font-weight:500}
+#scene .cap-title{font:700 15px var(--disp);letter-spacing:.04em}
+#floor path{stroke:rgba(17,18,20,.17);fill:none}
+.run{offset-rotate:0deg;animation:run 5.5s linear infinite;animation-delay:var(--d)}
+@keyframes run{from{offset-distance:0%;opacity:0}12%,85%{opacity:1}to{offset-distance:100%;opacity:0}}
+.tower{cursor:pointer;transition:opacity .4s}.tower.off{opacity:.28}
+.lift{transition:transform .5s var(--ease)}.tower:hover .lift{transform:translateY(-10px)}
+.scan{animation:scan 3.6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes scan{0%{transform:translateY(0);opacity:0}15%{opacity:.95}70%{opacity:.5}85%,to{transform:translateY(var(--up));opacity:0}}
+.spk{animation:spk 1.8s ease-out infinite;animation-delay:var(--d);transform-box:fill-box;transform-origin:center}
+@keyframes spk{0%{opacity:0;transform:translate(0,0) scale(1)}10%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.4)}}
+
+/* ===== KPI strip ===== */
+.strip{background:var(--ink);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpis div{padding:24px 20px 26px 0}.kpis div+div{padding-left:26px;border-left:1px solid rgba(255,255,255,.14)}
+.kpis .num{font-size:clamp(34px,4.2vw,56px);color:var(--y);font-variant-numeric:tabular-nums}
+.kpis span{display:block;font-size:15px;color:#c9cbd0;margin-top:6px}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}.kpis div:nth-child(3){padding-left:0;border-left:0}.kpis div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}}
+
+/* ===== sections ===== */
+section{padding-block:clamp(60px,7.5vw,112px)}
+section.tint{background:var(--paper)}
+.dk{background:var(--night);color:#fff}
+.dk .soft{color:var(--mist)}
+.head{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;margin-bottom:34px}
+.head h2{margin-top:16px}
+.head p.soft{max-width:46em;margin-top:14px;font-size:17px}
+.big{font-size:clamp(44px,7vw,104px);letter-spacing:-.035em;line-height:.95}
+
+/* application cards — reference anatomy */
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.apps{grid-template-columns:1fr}}
+.ac{position:relative;display:flex;flex-direction:column;gap:14px;min-height:300px;padding:clamp(24px,3vw,36px);background:var(--card);border:1px solid var(--edge);border-radius:6px;color:#fff;text-decoration:none;overflow:hidden;transition:border-color .35s var(--ease),background .35s var(--ease),transform .45s var(--ease)}
+.ac::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--y);transform:scaleY(0);transform-origin:top;transition:transform .45s var(--ease)}
+.ac:hover{border-color:var(--y);background:var(--card2);transform:translateY(-3px)}
+.ac:hover::before{transform:scaleY(1)}
+.ac .eye{color:var(--y);font-weight:600}
+.ac h3{font-size:clamp(28px,2.9vw,40px);letter-spacing:-.025em;max-width:13em}
+.ac p{color:var(--mist);font-size:15.5px;max-width:36em}
+.thumbs{display:flex;gap:8px;margin-top:4px}
+.thumbs span{width:68px;height:52px;border-radius:6px;overflow:hidden;background:linear-gradient(180deg,var(--t),var(--b));transform:translateY(6px);opacity:.75;transition:transform .45s var(--ease),opacity .35s;transition-delay:calc(var(--k)*40ms)}
+.thumbs img{width:100%;height:100%;object-fit:contain;padding:3px}
+.ac:hover .thumbs span{transform:none;opacity:1}
+.ac .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:8px}
+.ac .cnt{font:600 14px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--y)}
+.ac .go{width:46px;height:46px;border-radius:50%;border:1px solid var(--edge2);display:grid;place-items:center;color:var(--y);font-size:20px;transition:background .3s,color .3s,transform .4s var(--ease),border-color .3s}
+.ac:hover .go{background:var(--y);color:var(--ink);border-color:var(--y);transform:rotate(45deg)}
+
+/* machine cards — reference anatomy */
+.tools{display:flex;flex-direction:column;gap:12px;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:600 14px/1 var(--body);border:1px solid var(--edge2);background:var(--card);color:#e8e9ec;border-radius:6px;min-height:42px;padding:0 15px;transition:border-color .25s,color .25s,background .25s}
+.chips button:hover{border-color:var(--mist2)}
+.chips button[aria-pressed=true]{border-color:var(--y);color:var(--y)}
+.chips button em{font-style:normal;color:var(--mist2);margin-left:7px;font-weight:500}
+.chips button[aria-pressed=true] em{color:var(--y);opacity:.7}
+.find{font:500 15.5px var(--body);color:#fff;min-height:50px;border-radius:6px;border:1px solid var(--edge2);background:var(--card);padding:0 16px;width:min(100%,420px)}
+.find::placeholder{color:var(--mist2)}
+.find:focus{outline:none;border-color:var(--y)}
+.shown{font-size:15px;color:var(--mist);margin:4px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(min-width:1500px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1040px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+@media(min-width:1440px){.apps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mc{position:relative;display:flex;flex-direction:column;text-align:left;padding:0;background:var(--card);border:1px solid var(--edge);border-radius:6px;color:#fff;overflow:hidden;transition:border-color .3s,transform .45s var(--ease),box-shadow .45s var(--ease);transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.mc:hover{border-color:var(--edge2);box-shadow:0 26px 50px -24px rgba(0,0,0,.8)}
+.go2 .mc{animation:rise .7s var(--ease) both;animation-delay:calc(var(--i)*50ms)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.media{position:relative;width:100%;aspect-ratio:3/2;background:linear-gradient(180deg,var(--t),var(--b));display:grid;place-items:center;overflow:hidden}
+.media img{width:100%;height:100%;object-fit:contain;padding:5%;transition:transform .8s var(--ease)}
+.mc:hover .media img{transform:scale(1.07)}
+.media::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg);transition:left 1s var(--ease)}
+.mc:hover .media::after{left:140%}
+.mb{padding:22px 24px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.code{font:700 13px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--y)}
+.code span{letter-spacing:.1em;text-transform:none;font-weight:700}
+.mb h3{font-size:24px;letter-spacing:-.02em;color:#fff;margin-top:2px}
+.mb .rng{font:700 15px/1.2 var(--disp);color:#fff}
+.mb p{font-size:15px;color:var(--mist)}
+.fit{margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mist)}
+.fit i{width:8px;height:8px;border-radius:50%;border:1px solid var(--mist2)}
+.fit.listed{color:#e6e8eb}.fit.listed i{background:var(--good);border-color:var(--good)}
+.mf{border-top:1px solid var(--edge);padding:18px 24px;font:700 15.5px/1 var(--body);color:var(--y);display:flex;align-items:center;gap:8px}
+.mf i{font-style:normal;transition:transform .3s var(--ease)}.mc:hover .mf i{transform:translate(3px,-3px)}
+.none{padding:44px;border:1px dashed var(--edge2);border-radius:6px;text-align:center;color:var(--mist);grid-column:1/-1}
+.foot-note{font-size:13px;color:var(--mist2);margin-top:22px}
+
+/* application view hero */
+.crumbs{font-size:14px;padding-top:18px;color:#4a4734}
+.crumbs a{text-decoration:none;font-weight:600;color:var(--ink);border-bottom:1px solid rgba(17,18,20,.35)}
+.crumbs a:hover{border-color:var(--ink)}
+.av h1{font-size:clamp(48px,7.4vw,104px);margin:18px 0 22px}
+.av .tag{font:700 clamp(19px,1.6vw,22px)/1.3 var(--disp)}
+.av .lede{margin:12px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px;background:rgba(17,18,20,.08);border-radius:18px}
+.mosaic button{position:relative;border:0;padding:0;border-radius:10px;overflow:hidden;aspect-ratio:1.25/1;background:linear-gradient(180deg,var(--t),var(--b));animation:pop .7s var(--ease) both;animation-delay:calc(var(--k)*90ms + .15s)}
+.mosaic img{width:100%;height:100%;object-fit:contain;padding:8%;transition:transform .7s var(--ease)}
+.mosaic button:hover img{transform:scale(1.07)}
+.mosaic .t{position:absolute;left:0;bottom:0;background:var(--ink);color:var(--y);font:700 12px/1 var(--body);letter-spacing:.08em;padding:8px 10px;border-top-right-radius:8px}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}}
+.comps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:860px){.comps{grid-template-columns:1fr 1fr}}
+.comp{background:var(--card);border:1px solid var(--edge);border-radius:6px;padding:16px 18px}
+.comp small{display:block;font:700 12px/1 var(--body);letter-spacing:.12em;color:var(--y);margin-bottom:8px}
+.comp b{font-weight:500;font-size:15.5px;color:#fff}
+.more{display:flex;flex-wrap:wrap;gap:8px}
+.more a{text-decoration:none;border:1px solid var(--edge2);border-radius:999px;padding:10px 15px;font:600 14px/1 var(--body);color:#e8e9ec;transition:border-color .25s,color .25s}
+.more a:hover{border-color:var(--y);color:var(--y)}
+
+/* data centre */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+.fig{border-radius:20px;overflow:hidden;background:#0d0e10;cursor:zoom-in;position:relative;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.fig img{width:100%;transition:transform 1.2s var(--ease)}.fig:hover img{transform:scale(1.03)}
+.fig .zoom{position:absolute;right:14px;bottom:14px;background:var(--y);color:var(--ink);font:700 12px/1 var(--body);letter-spacing:.08em;padding:9px 12px;border-radius:8px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.facts>div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.facts .num{font-size:26px}.facts span{display:block;font-size:13px;color:var(--soft);margin-top:4px}
+.matrix{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(18px,2.8vw,34px)}
+.matrix h3{font-size:24px}
+.mx-head{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.mx-stats{display:flex;gap:22px;flex-wrap:wrap}
+.mx-stats div{display:flex;flex-direction:column}
+.mx-stats b{font:800 26px/1 var(--disp);color:var(--ink)}.mx-stats span{font-size:12px;color:var(--faint);margin-top:4px}
+.mx-ticks{position:relative;height:16px;font-size:11.5px;font-weight:600;color:var(--faint);margin:0 0 4px}
+.mx-ticks span{position:absolute;transform:translateX(-50%)}
+.mx-ticks span:first-child{transform:none}.mx-ticks span:last-child{transform:translateX(-100%)}
+.mx-scroll{overflow-x:auto;margin:0 -4px;padding:0 4px}
+.mx{min-width:960px;display:flex;flex-direction:column;gap:10px}
+.mxr{position:relative;isolation:isolate;display:grid;grid-template-columns:46px 76px minmax(210px,1.05fr) minmax(280px,1.7fr) 68px 100px 30px;gap:16px;align-items:center;padding:12px 16px 12px 12px;border-radius:16px;border:1px solid var(--line);background:#fff;text-align:left;width:100%;font:inherit;color:inherit;transition:border-color .3s var(--ease),box-shadow .35s var(--ease),transform .35s var(--ease);opacity:0;transform:translateX(-18px)}
+.go .mxr{animation:mxin .6s var(--ease) both;animation-delay:calc(var(--i)*60ms)}
+@keyframes mxin{to{opacity:1;transform:none}}
+.mxr::before{content:"";position:absolute;left:0;top:10%;bottom:10%;width:4px;border-radius:0 4px 4px 0;background:var(--ink)}
+.mxr.ms::before{background:var(--y)}
+.mxr:hover{border-color:var(--ink);box-shadow:0 18px 34px -22px rgba(17,18,20,.35);transform:translateY(-3px)}
+.mxr-no{font:800 17px/1 var(--disp);color:var(--faint);transition:color .3s}
+.mxr:hover .mxr-no{color:var(--ink)}
+.mxr-th{width:76px;height:58px;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,var(--t),var(--b))}
+.mxr-th img{width:100%;height:100%;object-fit:contain;padding:7%;transition:transform .5s var(--ease)}
+.mxr:hover .mxr-th img{transform:scale(1.14)}
+.mxr-info b{display:block;font:700 16px/1.25 var(--disp);letter-spacing:-.01em}
+.mxr-info span{display:block;font-size:13.5px;color:var(--soft);margin-top:3px}
+.mxr-track{position:relative;height:22px;border-radius:99px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
+.mxr-track::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/6 - 1px),var(--line) calc(100%/6 - 1px) calc(100%/6))}
+.mxr-track i{position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);min-width:40px;border-radius:99px;background:linear-gradient(90deg,#24262b,var(--ink));transform-origin:left;display:flex;align-items:center;justify-content:flex-end;padding-right:9px;box-shadow:0 0 0 3px #fff}
+.mxr-track i.ms{background:linear-gradient(90deg,#ffdf6e,var(--y))}
+.mxr-track i b{position:relative;z-index:1;font:700 11.5px/1 var(--body);color:#fff;white-space:nowrap}
+.mxr-track i.ms b{color:var(--ink)}
+.mxr-track i::after{content:"";position:absolute;top:0;bottom:0;left:-45%;width:45%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent)}
+.go .mxr-track i{animation:grow .9s var(--ease) both;animation-delay:calc(var(--i)*60ms + .15s)}
+.go .mxr-track i::after{animation:sweep 1.1s var(--ease) both;animation-delay:calc(var(--i)*60ms + .85s)}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes sweep{to{left:125%}}
+.mxr-track.nil{background:repeating-linear-gradient(-45deg,var(--paper) 0 7px,#ecebe4 7px 14px);display:flex;align-items:center;padding-left:14px}
+.mxr-track.nil::before{display:none}
+.mxr-track.nil em{font:600 13px/1 var(--body);font-style:normal;color:var(--soft)}
+.mxr-mat{font:700 12px/1 var(--body);padding:8px 0;border-radius:8px;background:var(--ink);color:#fff;text-align:center}
+.mxr-mat.ms{background:var(--y);color:var(--ink)}
+.mxr-d{font:600 14px/1.2 var(--body);color:var(--soft)}
+.mxr-go{color:var(--faint);font-size:15px;justify-self:end;transition:transform .3s var(--ease),color .3s}
+.mxr:hover .mxr-go{color:var(--ink);transform:translate(3px,-3px)}
+@media(max-width:760px){.mxr{grid-template-columns:40px 64px minmax(0,1fr) 54px 20px;grid-template-areas:"no th info mat go" "no th bar bar bar";row-gap:8px}
+  .mxr-no{grid-area:no}.mxr-th{grid-area:th;width:64px;height:48px}.mxr-info{grid-area:info}.mxr-track{grid-area:bar;height:26px}.mxr-mat{grid-area:mat}.mxr-go{grid-area:go}.mxr-d{display:none}}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:18px}
+.legend span{display:inline-flex;align-items:center;gap:8px}.legend i{width:18px;height:10px;border-radius:3px;background:var(--ink)}.legend i.ms{background:var(--y);box-shadow:inset 0 0 0 1.5px var(--ink)}
+
+/* BESS */
+.bess-figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+@media(max-width:860px){.bess-figs{grid-template-columns:1fr}}
+.bm{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.bm .media{aspect-ratio:16/10}
+.bm .b{padding:18px 20px 20px;display:grid;gap:6px}
+.bm .b small{font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.bm h3{font-size:22px}.bm p{font-size:14.5px;color:var(--soft)}
+.bm .t{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;margin-top:6px;font-size:13px;color:var(--faint)}.bm .t b{font:700 16px var(--disp);color:var(--ink)}
+.gantt{margin-top:24px;background:var(--ink);color:#fff;border-radius:20px;padding:clamp(18px,3vw,32px)}
+.gantt h3{font-size:22px}
+.g-row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;align-items:center;margin-top:16px}
+.g-row b{font-weight:600;font-size:15px}.g-row small{display:block;color:#9fa3aa;font-size:12.5px}
+.g-track{position:relative;height:34px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.12) 0 1px,transparent 1px calc(100%/5));border-radius:8px}
+.g-track i{position:absolute;left:0;top:5px;bottom:5px;width:var(--w);background:var(--y);border-radius:6px;transform-origin:left}
+.g-track i::after{content:attr(data-v);position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--ink);font:800 14px var(--disp);white-space:nowrap}
+.go .g-track i{animation:grow 1.3s var(--ease) both;animation-delay:calc(var(--i)*160ms + .1s)}
+.g-axis{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;margin-top:8px}
+.g-axis div{display:flex;justify-content:space-between;font-size:12px;color:#8e9198}
+.day{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;padding-top:20px;border-top:1px solid rgba(255,255,255,.14)}
+.day b{font:700 clamp(18px,1.8vw,24px)/1.2 var(--disp);color:var(--y)}
+.ybtn{display:inline-flex;align-items:center;gap:8px;background:var(--y);color:var(--ink);border:0;border-radius:12px;font:600 15px/1 var(--body);padding:14px 18px;min-height:46px;text-decoration:none;transition:transform .2s var(--ease)}
+.ybtn:hover{transform:translateY(-2px)}
+@media(max-width:640px){.g-row,.g-axis{grid-template-columns:1fr}.g-axis>span{display:none}}
+
+/* reel */
+.reel{position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:2/1}
+.reel figure{position:absolute;inset:0;margin:0;opacity:0;pointer-events:none;transition:opacity 1s var(--ease)}
+.reel figure.on{opacity:1;pointer-events:auto}
+.reel img{width:100%;height:100%;object-fit:cover}
+.reel figure.on img{animation:kb 7s linear both}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.reel figcaption{position:absolute;left:0;bottom:0;right:0;padding:clamp(18px,3vw,36px);background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.reel figcaption h3{font-size:clamp(22px,2.6vw,36px)}
+.reel figcaption p{color:#d2d4d8;font-size:15px;margin-top:6px;max-width:40em}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+.tabs button{border:1px solid var(--edge);background:var(--card);color:#fff;border-radius:8px;padding:14px 14px 16px;text-align:left;font:600 14px/1.25 var(--body);position:relative;overflow:hidden}
+.tabs button small{display:block;color:var(--mist2);font-weight:500;margin-top:4px}
+.tabs button::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--y);transform:scaleX(0);transform-origin:left}
+.tabs button.on{border-color:var(--edge2)}.tabs button.on::after{animation:fill 6s linear both}
+.tabs.hold button.on::after{animation-play-state:paused}
+@keyframes fill{to{transform:scaleX(1)}}
+@media(max-width:700px){.reel{aspect-ratio:4/3}.tabs{grid-template-columns:1fr 1fr}}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:980px){.pillars{grid-template-columns:1fr 1fr}}@media(max-width:560px){.pillars{grid-template-columns:1fr}}
+.pl{background:#fff;border-radius:18px;padding:26px 24px;border:1px solid var(--line);transition:border-color .3s,transform .4s var(--ease),box-shadow .4s}
+.pl:hover{border-color:var(--ink);transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(0,0,0,.35)}
+.pl .ic{width:58px;height:58px;border-radius:16px;background:var(--y);display:grid;place-items:center}
+.pl svg{width:34px;height:34px}
+.pl svg .d{stroke-dasharray:1;stroke-dashoffset:0}
+.go .pl svg .d{animation:draw 1.6s var(--ease) both}
+@keyframes draw{from{stroke-dashoffset:1}}
+.pl h4{font-size:20px;margin:20px 0 8px}
+.pl p{font-size:14.5px;color:var(--soft)}
+.pl .k{font:800 28px/1 var(--disp);margin-top:18px}
+
+/* company */
+.co{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:900px){.co{grid-template-columns:1fr}}
+.photos{display:grid;grid-template-columns:1fr 1.25fr;gap:14px;align-items:end}
+.photos img{border-radius:18px;width:100%;object-fit:cover}
+.photos .a{aspect-ratio:1;border:6px solid var(--y)}
+.photos .b{aspect-ratio:4/5}
+.ctry{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.ctry span{font:600 13px/1 var(--body);padding:9px 12px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.ctry span.hq{background:var(--ink);color:var(--y);border-color:var(--ink)}
+.cred{margin-top:22px;font-size:14px;color:var(--soft)}.cred b{color:var(--ink);font-weight:600}
+.quote{font:700 clamp(19px,1.8vw,24px)/1.3 var(--disp);margin-top:24px}
+
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:900px){.ct{grid-template-columns:1fr}}
+.ln{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.ln:last-child{border-bottom:1px solid var(--line)}
+.ln span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.ln b{font-weight:600;user-select:all;overflow-wrap:anywhere}
+.cp{border:1px solid var(--axis);background:#fff;border-radius:9px;font:600 13px/1 var(--body);padding:9px 11px;min-height:36px;transition:border-color .2s,background .2s}
+.cp:hover{border-color:var(--ink)}.cp.ok{background:var(--ink);color:var(--y);border-color:var(--ink)}
+form{background:var(--paper);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:520px){.f2{grid-template-columns:1fr}}
+label{display:grid;gap:7px;font-size:13px;font-weight:600;color:var(--soft)}
+input,select,textarea{font:500 15px var(--body);color:var(--ink);background:#fff;border:1px solid var(--axis);border-radius:12px;padding:13px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--y)}
+.sent{background:var(--ink);color:#fff;border-radius:16px;padding:18px;font-size:14px;white-space:pre-line}
+.sent b{color:var(--y)}
+.centres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
+@media(max-width:860px){.centres{grid-template-columns:1fr 1fr}}@media(max-width:520px){.centres{grid-template-columns:1fr}}
+.cn{border-radius:16px;border:1px solid var(--line);padding:18px;display:grid;gap:4px;background:#fff}
+.cn h4{font-size:18px}.cn small{color:var(--faint);font-size:12px;letter-spacing:.1em;text-transform:uppercase}.cn b{font-weight:600;font-size:14.5px;user-select:all;overflow-wrap:anywhere;margin-top:6px}
+
+footer{background:var(--ink);color:#c9cbd0;padding-block:48px 34px}
+.fg{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:flex-start}
+.fg p{margin-top:14px;font-size:14px}
+.fl{display:flex;flex-wrap:wrap;gap:10px 22px}.fl a{text-decoration:none;font-size:14.5px}.fl a:hover{color:var(--y)}
+.fb{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:13px;color:#8e9198}
+
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(10,10,12,.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);z-index:40;opacity:0;pointer-events:none;transition:opacity .35s var(--ease)}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(620px,100%);background:#fff;z-index:41;transform:translateX(104%);visibility:hidden;transition:transform .55s var(--ease),visibility 0s .55s;display:flex;flex-direction:column;box-shadow:-30px 0 60px rgba(0,0,0,.25);padding-top:env(safe-area-inset-top,0px)}
+.drawer.open{transform:none;visibility:visible;transition:transform .55s var(--ease)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
+.dh .code{color:var(--ink);background:var(--y);padding:9px 11px;border-radius:7px}
+.x{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1}
+.x:hover{border-color:var(--ink)}
+.db{overflow-y:auto;flex:1}
+.db .media{aspect-ratio:16/10}
+.dbi{padding:22px 24px 30px;display:grid;gap:18px}
+.dbi h2{font-size:clamp(28px,3vw,38px)}
+.mode{display:inline-block;font:700 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--y);padding:7px 10px;border-radius:7px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+@media(max-width:480px){.tiles{grid-template-columns:1fr 1fr}}
+.tile{background:var(--paper);border-radius:12px;padding:12px}
+.tile .num{font-size:22px}.tile span{display:block;font-size:12px;color:var(--soft);margin-top:4px}
+.spec{display:grid;grid-template-columns:120px minmax(0,1fr);border-top:1px solid var(--line)}
+.spec div{padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.spec .k{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding-top:12px}
+.passes{list-style:none;margin:0;padding:18px;background:var(--ink);color:#fff;border-radius:16px;display:grid;gap:12px;counter-reset:p}
+.passes li{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:14.5px;align-items:start}
+.passes li::before{counter-increment:p;content:counter(p);width:26px;height:26px;border-radius:50%;background:var(--y);color:var(--ink);display:grid;place-items:center;font:800 13px var(--disp)}
+.passes span{color:#b9bcc3}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.uses div{border:1px solid var(--line);border-radius:12px;padding:12px}.uses b{display:block;font-size:14.5px}.uses span{font-size:13px;color:var(--soft)}
+.dchips{display:flex;flex-wrap:wrap;gap:8px}
+.dchips a{border:1px solid var(--axis);border-radius:999px;padding:9px 13px;font:600 13px/1 var(--body);text-decoration:none;transition:border-color .2s}
+.dchips a:hover{border-color:var(--ink)}.dchips a.listed::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--good);margin-right:7px;vertical-align:middle}
+.dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.req{background:var(--paper);border-radius:16px;padding:18px;display:grid;gap:10px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pn button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;font:600 13px/1.2 var(--body);text-align:left}.pn button:last-child{text-align:right}.pn button:hover{border-color:var(--ink)}
+.df{padding:14px 18px;border-top:1px solid var(--line);background:#fff;display:grid}
+
+
+/* data centre header + explorer */
+.dch{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:28px}
+@media(max-width:1000px){.dch{grid-template-columns:1fr}}
+.dcside .facts{margin-top:0}
+@property --hx{syntax:'<percentage>';inherits:true;initial-value:50%}
+@property --hy{syntax:'<percentage>';inherits:true;initial-value:50%}
+.xp{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(330px,1fr);gap:16px;align-items:stretch;margin-bottom:16px}
+@media(max-width:1000px){.xp{grid-template-columns:1fr}}
+.xp-stage{position:relative;border-radius:24px;overflow:hidden;background:#0b0c0e;aspect-ratio:16/9;--hx:14.5%;--hy:36%;transition:--hx 1s var(--ease),--hy 1s var(--ease)}
+.xp-stage img{width:100%;height:100%;object-fit:cover;display:block}
+.xp-stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--hx) var(--hy),transparent 0,transparent 8%,rgba(6,7,9,.5) 24%,rgba(6,7,9,.62) 60%)}
+.hs{position:absolute;z-index:2;width:clamp(26px,2.4vw,38px);height:clamp(26px,2.4vw,38px);transform:translate(-50%,-50%);border-radius:50%;border:0;padding:0;background:var(--y);color:var(--ink);font:800 clamp(12px,.95vw,15px)/1 var(--disp);display:grid;place-items:center;box-shadow:0 0 0 2px var(--ink),0 6px 18px rgba(0,0,0,.45);transition:transform .35s var(--ease),background .3s,color .3s,box-shadow .3s}
+.hs::before{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--y);animation:ring 2.6s ease-out infinite;animation-delay:var(--d);pointer-events:none}
+@keyframes ring{from{transform:scale(.85);opacity:.9}to{transform:scale(2);opacity:0}}
+.hs:hover{transform:translate(-50%,-50%) scale(1.14)}
+.hs.on{background:var(--ink);color:var(--y);box-shadow:0 0 0 3px var(--y),0 10px 26px rgba(0,0,0,.5);transform:translate(-50%,-50%) scale(1.22)}
+.hs.on::before{border-color:#fff}
+.xp-card{position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:24px;padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;gap:18px}
+.xp-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.xp-no{font:800 46px/1 var(--disp);color:var(--y);font-variant-numeric:tabular-nums}.xp-no small{font-size:17px;color:var(--mist2);font-weight:600}
+.xp-nav{display:flex;gap:8px}
+.xp-nav button{width:44px;height:44px;border-radius:12px;border:1px solid var(--edge2);background:none;color:#fff;font-size:18px;transition:border-color .25s,color .25s}
+.xp-nav button:hover{border-color:var(--y);color:var(--y)}
+.xp-body{display:grid;gap:14px;animation:fadeup .55s var(--ease) both}
+.xp-body .eye{color:var(--y)}
+.xp-body h3{font-size:clamp(24px,2.1vw,32px);letter-spacing:-.02em}
+.xp-body p{color:var(--mist);font-size:15.5px}
+.xp-m{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:14px;align-items:center;background:#1b1e23;border:1px solid var(--edge);border-radius:16px;padding:10px 16px 10px 10px;text-align:left;color:#fff;width:100%;transition:border-color .3s,transform .3s var(--ease)}
+.xp-m:hover{border-color:var(--y);transform:translateY(-2px)}
+.xp-m .th{width:104px;height:78px;border-radius:11px;overflow:hidden;background:linear-gradient(180deg,var(--t),var(--b))}
+.xp-m .th img{width:100%;height:100%;object-fit:contain;padding:6%}
+.xp-m b{display:block;font:700 17px/1.2 var(--disp)}.xp-m span span{display:block;font-size:12.5px;color:var(--y);font-weight:600;margin-bottom:4px}
+.xp-m i{font-style:normal;color:var(--y);font-size:18px}
+.xp-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.xp-chips div{background:#1b1e23;border-radius:12px;padding:11px 12px}
+.xp-chips span{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mist2)}
+.xp-chips b{display:block;font:700 17px/1.2 var(--disp);margin-top:5px}
+.xp-prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.08)}
+.xp-prog i{display:block;height:100%;background:var(--y);transform-origin:left;transform:scaleX(0)}
+.xp-prog i.run{animation:fill 5s linear both}
+.xp.hold .xp-prog i{animation-play-state:paused}
+
+/* contact */
+.ct2{background:var(--paper)}
+.ctwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -48px rgba(17,18,20,.5);border:1px solid var(--line)}
+@media(max-width:980px){.ctwrap{grid-template-columns:1fr}}
+.ctl{position:relative;background:var(--ink);color:#fff;padding:clamp(28px,4vw,60px);display:grid;gap:24px;align-content:start;overflow:hidden}
+.ctl::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(-45deg,var(--y) 0 12px,transparent 12px 24px)}
+.ctl .eye{color:var(--y)}
+.ctl h2{font-size:clamp(42px,4.8vw,76px);line-height:.95;letter-spacing:-.03em;margin-top:-8px}
+.ctsub{font-size:18px;color:#c9cbd0;margin-top:-10px}
+.ctsteps{list-style:none;margin:0;padding:0;display:grid;gap:16px;counter-reset:s}
+.ctsteps li{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start}
+.ctsteps li::before{counter-increment:s;content:counter(s);width:42px;height:42px;border-radius:12px;background:var(--y);color:var(--ink);display:grid;place-items:center;font:800 17px var(--disp)}
+.ctsteps b{display:block;font:700 18px/1.2 var(--disp)}.ctsteps span{display:block;color:var(--mist);font-size:14.5px;margin-top:4px}
+.ctlines{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-bottom:10px}
+@media(max-width:560px){.ctlines{grid-template-columns:1fr}}
+.cl{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#1b1e23;border:1px solid var(--edge);border-radius:14px;padding:12px 12px 12px 16px;transition:border-color .25s}
+.cl:hover{border-color:var(--edge2)}
+.cl small{display:block;font:600 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mist2);margin-bottom:7px}
+.cl b{font:600 15px/1.2 var(--body);user-select:all;overflow-wrap:anywhere}
+.ic-btn{width:40px;height:40px;flex:none;border-radius:11px;border:1px solid var(--edge2);background:none;color:#fff;display:grid;place-items:center;transition:border-color .2s,color .2s,background .2s}
+.ic-btn:hover{border-color:var(--y);color:var(--y)}
+.ic-btn.ok{background:var(--y);border-color:var(--y);color:var(--ink)}
+.ctmeta{grid-column:1/-1;font-size:13.5px;color:var(--mist);line-height:1.65;margin-top:4px}
+form.ctf{background:#fff;border-radius:0;padding:clamp(28px,4vw,60px);display:grid;gap:16px;align-content:start}
+.ctf h3{font-size:clamp(22px,2vw,28px)}
+.cta.full{width:100%;min-height:56px;font-size:16px}
+.fnote{font-size:13px;color:var(--faint);margin-top:-4px}
+.xc{margin-top:clamp(48px,6vw,80px);background:var(--ink);color:#fff;border-radius:28px;padding:clamp(24px,3.6vw,52px)}
+.xc .eye{color:var(--y)}
+.xc h2{color:#fff}
+.xc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:980px){.xc-grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.xc-grid{grid-template-columns:1fr}}
+.xt{position:relative;isolation:isolate;overflow:hidden;background:#16181c;border:1px solid var(--edge);border-radius:18px;padding:22px 22px 18px;display:grid;gap:10px;transition:transform .4s var(--ease),background .3s,border-color .3s}
+.xt::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.xt:hover,.xt:focus-within{transform:translateY(-4px);background:#1a1d22;border-color:var(--edge2)}
+.xt:hover::before,.xt:focus-within::before{transform:scaleX(1)}
+.xt .xthead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.xt .rl{display:inline-flex;align-items:center;gap:9px;font:600 11.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mist2)}
+.xt .rl i{width:8px;height:8px;border-radius:50%;background:var(--y);position:relative;flex:none}
+.xt .rl i::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--y);animation:ping 2.4s ease-out infinite;animation-delay:var(--d)}
+.xt .tag{font:700 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--y);color:var(--y);border-radius:999px;padding:6px 9px}
+.xt .rg{font:700 clamp(24px,2vw,30px)/1.05 var(--disp);letter-spacing:-.02em;color:#fff}
+.xt .em{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--edge);padding-top:14px;margin-top:6px}
+.xt .em b{font-weight:600;font-size:14.5px;color:#e6e8eb;user-select:all;overflow-wrap:anywhere}
+
+/* product page */
+.pv .crumbs{color:var(--soft);padding-top:22px}
+.ph{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:start;padding-block:20px clamp(40px,5vw,72px)}
+@media(max-width:960px){.ph{grid-template-columns:1fr}}
+.stagebox{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(180deg,var(--t),var(--b));border:1px solid var(--line);cursor:zoom-in}
+.stagebox img{width:100%;height:100%;object-fit:contain;padding:4%;animation:fadeup .6s var(--ease) both}
+.stagebox.photo{background:#0b0c0e}.stagebox.photo img{object-fit:cover;padding:0}
+.stagebox.sheet{background:#0b0c0e}.stagebox.sheet img{padding:2%}
+.stagebox .zb{position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:transform .3s var(--ease)}.stagebox:hover .zb{transform:scale(1.08)}
+.stagebox .lbl{position:absolute;left:14px;top:14px;background:#fff;color:var(--ink);font:700 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:8px 10px;border-radius:999px}
+@keyframes fadeup{from{opacity:0;transform:scale(.98)}}
+.gal{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.gal button{width:118px;aspect-ratio:4/3;border-radius:12px;overflow:hidden;border:2px solid transparent;padding:0;background:linear-gradient(180deg,var(--t,#222),var(--b,#111));transition:border-color .25s,transform .25s var(--ease);position:relative}
+.gal button:hover{transform:translateY(-2px)}
+.gal button[aria-pressed=true]{border-color:var(--ink)}
+.gal img{width:100%;height:100%;object-fit:contain;padding:6%}
+.gal button.ph2 img,.gal button.sh img{object-fit:cover;padding:0}
+.gal small{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font:600 11px/1 var(--body);padding:12px 6px 6px;text-align:left}
+.pi{display:grid;gap:20px;position:sticky;top:100px}
+.codeline{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pill-y{font:800 13px/1 var(--disp);letter-spacing:.08em;background:var(--y);padding:9px 11px;border-radius:8px}
+.pill-k{font:600 12.5px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.pi h1{font-size:clamp(38px,4.2vw,64px);margin:0;letter-spacing:-.03em;line-height:.98}
+.rrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.rrow .num{font-size:24px}
+.mode{display:inline-block;font:700 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--y);padding:8px 10px;border-radius:8px}
+.pi .lead{font-size:17px;color:var(--soft);max-width:34em}
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.keys div{padding:14px 14px 13px}.keys div+div{border-left:1px solid var(--line)}
+.keys .num{font-size:clamp(20px,1.8vw,26px)}.keys span{display:block;font-size:12px;color:var(--soft);margin-top:5px}
+@media(max-width:520px){.keys{grid-template-columns:1fr 1fr}.keys div:nth-child(3){border-left:0}.keys div:nth-child(n+3){border-top:1px solid var(--line)}}
+.used{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.used a{text-decoration:none;border:1px solid var(--axis);border-radius:999px;padding:8px 12px;font:600 13px/1 var(--body);transition:border-color .2s,background .2s}
+.used a:hover{border-color:var(--ink);background:var(--paper)}
+.used a.listed::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--good);margin-right:7px;vertical-align:middle}
+.tabsbar{position:sticky;top:76px;z-index:6;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-block:1px solid var(--line)}
+.tabsbar .in{display:flex;gap:6px;overflow-x:auto}
+.tabsbar button{border:0;background:none;padding:18px 14px 15px;font:600 15px/1 var(--body);color:var(--soft);border-bottom:3px solid transparent;white-space:nowrap;transition:color .2s,border-color .3s}
+.tabsbar button:hover{color:var(--ink)}
+.tabsbar button[aria-selected=true]{color:var(--ink);border-color:var(--y)}
+.pane{padding-block:clamp(30px,4vw,56px)}
+.pane[hidden]{display:none}
+.pane>.in{animation:fadeup .5s var(--ease) both}
+.spec2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
+@media(max-width:760px){.spec2{grid-template-columns:1fr}}
+.spec2 .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.spec2 .k{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);padding-top:3px}
+.jhead{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;margin-bottom:20px}
+.jhead h3{font-size:clamp(22px,2vw,28px)}.jhead p{color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:p;list-style:none;margin:0;padding:0}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.steps li{background:var(--paper);border-radius:16px;padding:20px;position:relative;overflow:hidden}
+.steps li::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--y);font:800 15px var(--disp);margin-bottom:14px}
+.steps li::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:3px;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.steps li:hover::after{transform:scaleX(1)}
+.steps b{display:block;font:700 17px/1.2 var(--disp)}.steps span{display:block;color:var(--soft);font-size:14.5px;margin-top:6px}
+.usegrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.usegrid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.usegrid{grid-template-columns:1fr}}
+.usegrid div{border:1px solid var(--line);border-radius:16px;padding:20px}.usegrid b{display:block;font:700 18px var(--disp)}.usegrid span{display:block;color:var(--soft);font-size:14.5px;margin-top:6px}
+.req2{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between;background:var(--paper);border-radius:20px;padding:clamp(22px,3vw,36px)}
+.req2 h3{font-size:clamp(22px,2vw,28px)}.req2 p{color:var(--soft);margin-top:8px;max-width:40em}
+.pnav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.pnav a{text-decoration:none;border:1px solid var(--edge);border-radius:12px;padding:16px 18px;color:#fff;transition:border-color .25s}
+.pnav a:hover{border-color:var(--y)}.pnav a:last-child{text-align:right}
+.pnav small{display:block;color:var(--y);font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.pnav b{font:700 17px var(--disp)}
+
+.lb{position:fixed;inset:0;z-index:60;background:rgba(8,8,10,.94);display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.lb.open{opacity:1;pointer-events:auto}.lb img{max-height:100%;max-width:100%;border-radius:10px}
+.lb .x{position:absolute;top:14px;right:14px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top" id="topbar"><div class="in bar">
+  <a class="logo" href="#home" aria-label="Nikit home"><img decoding="async" src="img/logo-dark.png" alt="nikit"></a>
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav">
+    <a href="#applications" data-k="applications">Applications</a>
+    <a href="#systems" data-k="systems">All systems</a>
+    <a href="#datacentre" data-k="datacentre">Data Centre</a>
+    <a href="#bess" data-k="bess">BESS</a>
+    <a href="#company" data-k="company">Company</a>
+    <a class="cta" href="#contact">Discuss your application <span class="ar">↗</span></a>
+  </nav>
+</div></header>
+
+<!-- ================= HOME ================= -->
+<div id="home" class="view">
+  <div class="hero">
+    <div class="glow"></div>
+    <div class="in stage">
+      <div>
+        <h1 id="h1"></h1>
+        <p class="lede">One technology platform. Three engineering families. Choose your application and every Nikit welding system it needs comes up — with the catalogue spec for each.</p>
+        <div class="count"><div class="num" id="total">0</div><p><span id="totalLabel">welding systems</span><small id="totalSub">across three engineering families</small></p></div>
+        <div class="seg" id="apps" role="group" aria-label="Choose your application"></div>
+        <p class="seg-note">Tap an application to see all the machines it needs.</p>
+      </div>
+      <svg id="scene" viewBox="0 40 640 520" role="img" aria-label="Systems per engineering family"></svg>
+    </div>
+  </div>
+
+  <div class="strip"><div class="in kpis" id="kpis">
+    <div><div class="num" data-to="1977" data-plain>1977</div><span>Welding since</span></div>
+    <div><div class="num" data-to="1200" data-suffix="+">1200+</div><span>Welding machines delivered</span></div>
+    <div><div class="num" data-to="300" data-suffix="+">300+</div><span>Automation systems</span></div>
+    <div><div class="num" data-to="13">13</div><span>Countries served</span></div>
+  </div></div>
+
+  <section class="dk" id="applications">
+    <div class="in">
+      <div class="head"><div><span class="eye">Application-led engineering</span><h2 class="big">Start with <span class="y">your industry.</span></h2></div>
+        <p class="soft" style="max-width:26em;font-size:17px">Every Nikit system, grouped by what you build. Open an application to see all the machines it needs.</p></div>
+      <div class="apps" id="appCards"></div>
+    </div>
+  </section>
+
+  <section class="tint" id="datacentre"><div class="in" id="dcBlock"></div></section>
+  <section id="bess"><div class="in" id="bessBlock"></div></section>
+
+  <section class="dk" id="systems">
+    <div class="in">
+      <div class="head"><div><span class="eye">The welding people at work</span><h2>Real machines. <span class="y">Real joints.</span></h2></div>
+        <p class="soft" style="max-width:30em">Photographed at Nikit's Bengaluru works — the same cells we build, ship and commission across 13 countries.</p></div>
+      <div class="reel" id="reelBox"></div>
+      <div class="tabs" id="reelTabs"></div>
+
+      <div class="head" style="margin-top:clamp(64px,8vw,110px)"><div><span class="eye">FlowCore · Flexi / Rigid / Structure</span><h2>Every system. <span class="y">One platform.</span></h2></div></div>
+      <div class="tools">
+        <div class="chips" id="allFam" role="group" aria-label="Engineering family"></div>
+        <input class="find" id="allFind" type="search" placeholder="Search machine or model code" aria-label="Search machine or model code">
+      </div>
+      <p class="shown" id="allShown" aria-live="polite"></p>
+      <div class="grid" id="allGrid"></div>
+      <p class="foot-note">* Where earlier catalogue ranges differ from later revisions, confirm the current welding range with Nikit before specifying a machine.</p>
+    </div>
+  </section>
+
+  <section class="tint" id="why">
+    <div class="in">
+      <div class="head"><div><span class="eye">Why Nikit</span><h2>One platform <span class="hl">philosophy.</span></h2></div></div>
+      <div class="pillars" id="pillars">
+        <div class="pl"><div class="ic"><svg viewBox="0 0 44 44" fill="none" stroke="#111214" stroke-width="2.6" stroke-linejoin="round"><path class="d" pathLength="1" d="M25 4 9 25h11l-2 15 16-21H23l2-15z"/></svg></div><h4>Radically efficient</h4><p>A full weld cycle from as little as 16 Wh, with peak draw from 400 W — precision without the power bill or the generator.</p><div class="k">16 Wh</div></div>
+        <div class="pl"><div class="ic"><svg viewBox="0 0 44 44" fill="none" stroke="#111214" stroke-width="2.6"><rect class="d" pathLength="1" x="11" y="11" width="22" height="22" rx="3"/><path class="d" pathLength="1" d="M17 4v6M27 4v6M17 34v6M27 34v6M4 17h6M4 27h6M34 17h6M34 27h6"/><rect x="17.5" y="17.5" width="9" height="9" fill="#111214" stroke="none"/></svg></div><h4>Teach, don't program</h4><p>Nikit TEACH UI on a 7″–10″ touch panel: operators teach a joint once and run it forever. AVC across the range.</p><div class="k">7″–10″</div></div>
+        <div class="pl"><div class="ic"><svg viewBox="0 0 44 44" fill="none" stroke="#111214" stroke-width="2.6"><path class="d" pathLength="1" d="M6 34h32M10 28l8-9 7 6 11-13"/><circle cx="36" cy="12" r="3" fill="#111214" stroke="none"/></svg></div><h4>Every weld, on record</h4><p>Data logging and cloud monitoring are standard on every machine — full traceability for audited, regulated production.</p><div class="k">100% logged</div></div>
+        <div class="pl"><div class="ic"><svg viewBox="0 0 44 44" fill="none" stroke="#111214" stroke-width="2.6" stroke-linejoin="round"><path class="d" pathLength="1" d="M22 4 8 9v11c0 9 6 16.5 14 19 8-2.5 14-10 14-19V9L22 4z"/><path class="d" pathLength="1" d="m15 22 5 5 9-10"/></svg></div><h4>Purge-perfect by default</h4><p>Automated inbuilt purge systems deliver oxidation-free root quality on every cycle, hands-off.</p><div class="k">Inbuilt purge</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="company">
+    <div class="in co">
+      <div class="photos"><img decoding="async" class="a" src="img/factory.webp" alt="Nikit Engineers works, Harohalli, Bengaluru"><img decoding="async" class="b" src="img/experience-centre.webp" alt="Nikit Experience Centre with machines on the floor"></div>
+      <div>
+        <span class="eye">Our company</span>
+        <h2 style="margin-top:16px">Welding since <span class="hl">1977.</span></h2>
+        <p class="soft" style="margin-top:16px;font-size:17px">For over 49 years, welding has been our passion. Nikit Engineers builds automation for some of the most complex applications in Aerospace, Defence, Hydraulic, Industrial and Medical manufacturing — backed by year-round service and relationships built on trust.</p>
+        <div class="ctry" id="ctry"></div>
+        <p class="quote">The signature <span class="hl">Yellow</span> is our passion; the bold Black, our precision.</p>
+        <p class="cred">Envisioned by <b>T.C. Venugopal Rao</b> · Innovated by <b>T.V. Niranjan Kumar</b> · Strategised by <b>T.N. Pradeep Kumar Naidu</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ct2" id="contact">
+    <div class="in">
+      <div class="ctwrap">
+        <div class="ctl">
+          <span class="eye">Next step</span>
+          <h2>Send us your joint.</h2>
+          <p class="ctsub">We'll send back a welded sample and the full data log.</p>
+          <ol class="ctsteps">
+            <li><div><b>Share your component</b><span>Drawing, material, joint type and target volume.</span></div></li>
+            <li><div><b>Proof weld and data log</b><span>Welded on the matching Nikit cell, every parameter recorded.</span></div></li>
+            <li><div><b>Delivery commitment</b><span>From 20 working days, with commissioning support.</span></div></li>
+          </ol>
+          <div class="ctlines" id="lines"></div>
+        </div>
+        <form class="ctf" id="form" novalidate>
+          <div><span class="eye">Enquiry</span><h3 style="margin-top:10px">Tell us about your application</h3></div>
+          <div class="f2"><label for="fName">Name<input id="fName" name="name" autocomplete="name" required placeholder="Your name"></label><label for="fCo">Company<input id="fCo" name="company" autocomplete="organization" placeholder="Company"></label></div>
+          <div class="f2"><label for="fMail">Work email<input id="fMail" name="email" type="email" autocomplete="email" required placeholder="name@company.com"></label><label for="fCountry">Country<input id="fCountry" name="country" autocomplete="country-name" placeholder="Country"></label></div>
+          <div class="f2"><label for="fApp">Application<select id="fApp" name="app"></select></label><label for="fMach">Machine<select id="fMach" name="machine"></select></label></div>
+          <label for="fMsg">Your component and joint<textarea id="fMsg" name="msg" placeholder="e.g. SS 316L chilled-water header, 8″ with 2″ ports, about 400 joints a month"></textarea></label>
+          <button class="cta full" type="submit">Send enquiry <span class="ar">↗</span></button>
+          <p class="fnote" id="fnote"></p>
+          <div class="sent" id="sent" hidden></div>
+        </form>
+      </div>
+      <div class="xc">
+        <div class="head" style="margin-bottom:22px"><div><span class="eye">Global experience centres</span><h2 style="font-size:clamp(28px,3vw,42px)">See the machines run — <span class="y">on your component.</span></h2></div></div>
+        <div class="xc-grid" id="centres"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= APPLICATION VIEW ================= -->
+<div id="appview" hidden></div>
+
+<!-- ================= MACHINE PAGE ================= -->
+<div id="mview" class="pv" hidden></div>
+
+<footer><div class="in">
+  <div class="fg">
+    <div><a class="logo" href="#home" style="display:inline-block"><img decoding="async" src="img/logo-dark.png" alt="nikit"></a><p>Precision. Automation. Intelligence.<br>Nikit Engineers · Bengaluru, India</p></div>
+    <div class="fl"><a href="#applications">Applications</a><a href="#systems">All systems</a><a href="#datacentre">Data Centre</a><a href="#bess">BESS</a><a href="#company">Company</a><a href="#contact">Contact</a><a href="https://nikitengineers.in" target="_blank" rel="noopener">nikitengineers.in ↗</a><a href="https://machinedata.ai" target="_blank" rel="noopener">MachineData.ai ↗</a><a href="https://www.youtube.com/@Nikitengineers" target="_blank" rel="noopener">YouTube ↗</a><a href="https://www.linkedin.com/company/nikitengineers-india" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  </div>
+  <div class="fb"><span>© 2026 Nikit Engineers. All rights reserved.</span><span>FlowCore · Flexi / Rigid / Structure</span></div>
+</div></footer>
+
+<div class="lb" id="lb"><button class="x" aria-label="Close">×</button><img decoding="async" alt=""></div>
+
+<script>
+window.NIKIT_PDF=true;window.NIKIT_LIVE=true;
+const IMG={"mpsw-v1":["#a5a5a5","#939393"],"mpsw-v2":["#989898","#b0b0b0"],"mpsw-v3":["#ababab","#cacaca"],"mpsw-v4":["#f7f7f7","#f7f7f7"],"mpsw-v5":["#b7b7b7","#bbbbbb"],"psw":["#ffffff","#f3f3f3"],"pow":["#eae9dc","#e9e6cf"],"ow-8g":["#01060c","#080607"],"mow-v1":["#fefefe","#fefefe"],"mow-v2":["#f2f2f0","#e4e3df"],"mcw-v1":["#f2f2f0","#e4e3df"],"mcw-v2":["#f2f2f0","#e4e3df"],"cbw":["#f2f2f0","#e4e3df"],"mfhw-v1":["#010101","#060504"],"mfhw-v2":["#010101","#060504"],"fhw":["#000000","#100e08"],"mbw":["#9a9a9a","#8d8d8d"],"oaow":["#f1f0e1","#efedd2"],"pw-gt":["#f2f2f0","#e4e3df"],"pw-ct":["#fdfdfd","#ffffff"],"mpw":["#cccfd1","#babfc2"],"mlw":["#fefefe","#fdfdfd"],"rbw":["#ffffff","#ffffff"],"bess-m01":["#efeff1","#bbbabf"],"bess-m02":["#e8e7ec","#d4d2d7"],"bess-m03":["#eae8ed","#c0bdbe"],"positioner":["#878469","#2c272a"],"welding-table":["#999fa7","#7f766e"],"cad-mcw-v1":["#ababab","#9e9e9e"],"cad-mcw-v2":["#e8e8e8","#e5e5e5"],"cad-mow-v1":["#ffffff","#fcfcfc"],"cad-mow-v2":["#ededed","#efefef"],"cad-ow-8g":["#f8f8f8","#cccccc"],"cad-cbw":["#d1d1d1","#dedede"],"cad-mfhw-v1":["#9a9a9a","#979797"],"cad-mfhw-v2":["#ffffff","#ffffff"],"cad-fhw":["#efefef","#c8c8c8"],"cad-pw-gt":["#d0d0d6","#d5d5da"],"photo-mow-v1":["#ce9071","#7a7215"]};
+const FAM={flexi:"FlowCore Flexi",rigid:"FlowCore Rigid",structure:"Structure Series"};
+const W="Flange/connector + tube & tube + tube",P="Automated inbuilt purge system",SP="1–40 deg/sec";
+const S=[
+{s:"mpsw-v1",c:"MPSW V1",f:"rigid",n:"Mini Pipe Spool Welder V1",m:"Job rotates",r:"¼″–6″",d:"Compact spool fabrication with chuck and tailstock.",l:"Entry point to spool automation — chuck-and-tailstock welding of spools up to 1 m.",st:[["20 Wh","Energy / cycle"],["700 W","Peak power"],["1 m","Max part"],["25 days","Delivery"]],sp:[["Range","¼″–6″ tubes & elbows"],["Weldability",W],["Process","TIG + wire feed / MIG"],["Purging",P],["Speed",SP],["Control","7″ touch · Nikit TEACH UI_2 (AVC opt)"],["Clamping","Self-centre chuck + adjustable tailstock"],["Axes","X1000 · Y200 · Z200 mm · R360° · WF360°"],["Footprint","2000 × 1800 × 1200 mm · 500 kg"]],u:[["HVAC","Short spools and fitting sets"],["Medical","Clean spools for gas and process"],["Fire Safety","Fabricated branch spools"],["Oil & Gas","Instrument and utility spools"]],j:["Tube to tube and flange to tube","V-groove butt weld · TIG · job rotates under a fixed torch",[["Root pass","melts both edges for full penetration"],["Fill pass","wire-fed layer builds up the groove"],["Cap pass","seals the top with slight reinforcement"],["Purge gas","argon inside keeps the root oxide-free"]]]},
+{s:"mpsw-v2",c:"MPSW V2",f:"rigid",n:"Mini Pipe Spool Welder V2",m:"Single weld · Job rotates",r:"¼″–13″",d:"Single-station spool welding for mid-size distribution piping.",l:"Single-station spool cell stretching to 13″ diameter and 3 m part lengths.",st:[["20 Wh","Energy / cycle"],["700 W","Peak power"],["3 m","Max part"],["45 days","Delivery"]],sp:[["Range","¼″–13″ tubes & elbows"],["Weldability",W],["Process","TIG + wire feed / MIG"],["Purging",P],["Speed",SP],["Control","7″ touch · Nikit TEACH UI_2 (AVC opt)"],["Clamping","Self-centre chuck + adjustable tailstock"],["Axes","X1500 · Y500 · Z500 mm · R360° · WF360°"],["Footprint","2000 × 4000 × 1200 mm · 800 kg"]],u:[["HVAC","Mid-size distribution spools"],["Medical","Process skid spools with full data logs"],["Industrial","Plant piping packages"],["Oil & Gas","Utility and process spools to 13″"]],j:["Elbow and reducer to flange","V-groove butt weld · TIG · job rotates under a fixed torch",[["Root pass","melts both edges for full penetration"],["Fill pass","wire-fed layer builds up the groove"],["Cap pass","seals the top with slight reinforcement"],["Purge gas","argon inside keeps the root oxide-free"]]]},
+{s:"mpsw-v3",c:"MPSW V3",f:"rigid",n:"Mini Pipe Spool Welder V3",r:"2″–4″",d:"Dual/quad ID and OD welding for repeatable pipe spool output."},
+{s:"mpsw-v4",c:"MPSW V4",f:"rigid",n:"Mini Pipe Spool Welder V4",m:"Dual / Quad · Job rotates",r:"2″–10″",d:"Dual/quad ID and OD welding for chiller and process spools.",l:"The V4 architecture opens up to 10″ pipe, with a 10″ touch HMI.",st:[["40 Wh","Energy / cycle"],["900 W","Peak power"],["×4","Welds / cycle"],["50 days","Delivery"]],sp:[["Range","2″–10″ tubes & elbows"],["Pipe length","78″–236″ (2–6 m)"],["Weldability",W],["Process","ID + OD TIG + wire feed / MIG"],["Speed",SP],["Control","Nikit TEACH UI_2 + 10″ touch"],["Clamping","Self-centre chuck / fixture plate"],["Axes","Main X6500 mm · OD/ID stations · R1 & R2 360°"],["Footprint","2200 × 8000 × 1600 mm · 1400 kg"]],u:[["HVAC","District cooling and large chiller spools"],["Medical","Large process and utility spools"],["Industrial","Mid-bore plant piping at line rate"],["Oil & Gas","Process spools to 10″"]],j:["Dual-torch pipe to flange","Slip-on flange welded inside + outside · TIG · job rotates",[["Outside root","torch 1 fuses pipe to flange"],["Outside cap","torch 1 finishes the fillet to size"],["Inside weld","torch 2 seals the pipe end to the bore"],["Dual torch","inside and outside welded at once"]]]},
+{s:"mpsw-v5",c:"MPSW V5",f:"rigid",n:"Mini Pipe Spool Welder V5",m:"Dual / Quad · Job rotates",r:"2″–24″",d:"Large-bore dual/quad welding for heavy utility spools.",l:"Top of the dual/quad range — ID + OD simultaneous welding on pipe up to 24″.",st:[["50 Wh","Energy / cycle"],["1200 W","Peak power"],["24″","Max diameter"],["50 days","Delivery"]],sp:[["Range","2″–24″ tubes & elbows"],["Pipe length","78″–236″ (2–6 m)"],["Weldability",W],["Process","ID + OD TIG + wire feed / MIG"],["Speed",SP],["Control","Nikit TEACH UI_2 + 10″ touch"],["Clamping","Self-centre chuck / fixture plate"],["Axes","Main X6500 mm · OD/ID stations · R1 & R2 360°"],["Footprint","2200 × 8000 × 1600 mm · 1600 kg"]],u:[["Industrial","Heavy plant and utility spools"],["HVAC","Large-bore district energy piping"],["Medical","Campus-scale utility distribution"],["Oil & Gas","Large process spools to 24″"]],j:["Long flanged spool for main headers","Slip-on flange welded inside + outside · MIG · job rotates",[["Outside root","fuses pipe to flange"],["Outside fill","builds up the thick-wall fillet"],["Outside cap","finishes the fillet to size"],["Inside weld","seals the pipe end to the bore"]]]},
+{s:"psw",c:"PSW",f:"rigid",n:"Pipe Spool Welder — TIG + MIG",r:"2″–24″",d:"Heavy production line for long spools and multipass welding."},
+{s:"pow-v1",i:"pow",c:"POW V1",f:"rigid",n:"Port Welder V1",m:"Torch rotates",r:"¼″–4″ ports",d:"Tube-to-port joints for CDU manifolds and small multi-port headers.",l:"Purpose-built for tube-to-port joints — flat and V ports, with automatic pitch pushing.",st:[["20 Wh","Energy / cycle"],["700 W","Peak power"],["4″","Max port"],["30 days","Delivery"]],sp:[["Range","¼″–4″ ports"],["Weldability","Tube-to-port · flat & V port joints"],["Process","TIG + wire feed / MIG"],["Purging",P],["Speed",SP],["Control","7″ touch · Nikit TEACH UI_2 (AVC opt)"],["Clamping","Pipe fixture (opt) / auto pitch pusher"],["Axes","X160 · Z300 mm · R360° · WF360° (opt)"],["Footprint","2000 × 1400 × 1000 mm · 400 kg"]],u:[["HVAC","Gas outlet headers with repeat pitch"],["Fire Safety","Branching in suppression manifolds"],["Medical","Multi-port headers and manifolds"],["Oil & Gas","Instrumentation and sampling ports"]],j:["CDU manifold with small ports","Thin-wall port to header · TIG · torch rotates",[["Root pass","fuses port edge to the header opening"],["Cap pass","wire-fed fillet, smooth and leak-tight"],["Purge gas","argon inside protects the root"]]]},
+{s:"pow-v2",i:"pow",c:"POW V2",f:"rigid",n:"Port Welder V2",m:"Torch rotates",r:"¼″–8″ ports",d:"Branch tees and header ports up to 8″ with automatic pitch pushing.",l:"Purpose-built for tube-to-port joints — flat and V ports, with automatic pitch pushing.",st:[["20 Wh","Energy / cycle"],["700 W","Peak power"],["8″","Max port"],["30 days","Delivery"]],sp:[["Range","¼″–8″ ports"],["Weldability","Tube-to-port · flat & V port joints"],["Process","TIG + wire feed / MIG"],["Purging",P],["Speed",SP],["Control","7″ touch · Nikit TEACH UI_2 (AVC opt)"],["Clamping","Pipe fixture (opt) / auto pitch pusher"],["Axes","X160 · Z300 mm · R360° · WF360° (opt)"],["Footprint","2000 × 1400 × 1000 mm · 400 kg"]],u:[["HVAC","Gas outlet headers with repeat pitch"],["Fire Safety","Branching in suppression manifolds"],["Medical","Multi-port headers and manifolds"],["Oil & Gas","Instrumentation and sampling ports"]],j:["Branch tee and header ports","Branch set on header · torch rotates around the port",[["Root pass","fuses branch edge to the header opening"],["Fill pass","builds up the bevel around the saddle"],["Cap pass","blends branch into the header"],["Purge gas","argon inside protects the root"]]]},
+{s:"ow-8g",c:"OW 8G",f:"rigid",n:"Orbital Welder — 8th Gen",m:"Torch rotates",r:"¼″–6″",d:"Enclosed orbital cell for precision production tube welding.",l:"Eighth-generation flagship orbital cell — enclosed, AVC inbuilt, parts up to 6 m.",st:[["20 Wh","Energy / cycle"],["700 W","Peak power"],["6 m","Max part"],["40 days","Delivery"]],sp:[["Range","¼″–6″ tubes"],["Weldability",W],["Process","TIG + wire feed / MIG"],["Purging",P],["Speed",SP],["Control","7″ touch · Nikit TEACH UI_2 (AVC inbuilt)"],["Clamping","Height adjuster + self-centre clamp"],["Axes","X160 · Z160 mm · R360° · WF360°"],["Footprint","2000 × 1200 × 1000 mm enclosed · 400 kg"]],u:[["HVAC","Production chilled-water piping"],["Medical","Validated med-gas and pharma tube"],["Heat Exchangers","Precision tube-to-header work"],["Fire Safety","Certified suppression piping"]],j:["Vertical small-bore tubing","Vertical 360° butt weld · TIG · torch circles the tube",[["Root pass","fuses both tube ends, full penetration"],["Cap pass","thin outer layer, smooth bead"],["Purge gas","argon keeps the bore clean"],["Torch rotation","tube stays vertical, torch circles 360°"]]]},
+{s:"mow-v1",c:"MOW V1",f:"rigid",n:"Mini Orbital Welder V1",r:"¼″–6″",d:"Portable orbital tube and pipe welding cell."},
+{s:"mow-v2",c:"MOW V2",f:"rigid",n:"Mini Orbital Welder V2",r:"¼″–6″",d:"Self-centering clamping for longer tube assemblies."},
+{s:"mcw-v1",c:"MCW V1",f:"rigid",n:"Mini Circular Welder V1",r:"¼″–10″",d:"Rotating-component cell for reducers, tube joints and flanges."},
+{s:"mcw-v2",c:"MCW V2",f:"rigid",n:"Mini Circular Welder V2",r:"¼″–12″",d:"Elbow and flange fabrication with heavier component handling."},
+{s:"cbw",c:"CBW",f:"rigid",n:"Column & Boom Welder",r:"Up to Ø3 m",d:"Linear and circular seam welding for vessels and large pipe."},
+{s:"mfhw-v1",c:"MFHW V1",f:"flexi",n:"Mini Flexi Hose Welder V1",m:"Hose rotates",r:"¼″–2″",d:"Compact collar and connector welding for flexible metal hose.",l:"Compact end-fitting welding cell for flexible hose assemblies up to 2″.",st:[["16 Wh","Energy / cycle"],["500 W","Peak power"],["35°/s","Max speed"],["20 days","Delivery"]],sp:[["Range","¼″–2″ (75 mm)"],["Weldability","Flange + tube · tube + tube · reducers"],["Process","TIG + wire feed / TIG fusion"],["Purging",P],["Speed","1–35 deg/sec"],["Control","7″ touch · Nikit TEACH UI"],["Data","Data log & cloud monitoring"],["Axes","X160 · Y160 · Z160 mm · R360° · WF360°"],["Footprint","1800 × 1300 × 1000 mm · 350 kg"]],u:[["Defence","Hydraulic & fuel flex-hose assemblies"],["Aerospace","Metal-braided hose end fittings"],["Space","Cryogenic propellant flex lines"],["Semiconductor","UHP gas-delivery hoses, logged welds"]],j:["Flange welded reducer","Reducer to flange butt weld · TIG · part rotates",[["Root pass","TIG fusion, full penetration at the bore"],["Cap pass","wire-fed TIG, smooth outer bead"],["Purge gas","argon keeps the root oxide-free"],["Also welds","flange to tube and tube to tube"]]]},
+{s:"mfhw-v2",c:"MFHW V2",f:"flexi",n:"Mini Flexi Hose Welder V2",r:"¼″–4″*",d:"Wider-bore hose end-fitting welding for production assemblies."},
+{s:"fhw",c:"FHW",f:"flexi",n:"Flexi Hose Welder",r:"250 mm bore*",d:"Rotating torch for long flexible hose assemblies and flange terminations."},
+{s:"mbw",c:"MBW",f:"flexi",n:"Mini Bellow Welder",r:"¼″–4″",d:"Precision welding of bellows and expansion joints."},
+{s:"oaow",c:"OAOW",f:"flexi",n:"Open Arc Orbital Welder",r:"¼″–4″*",d:"Open-arc TIG/MIG welding for cooling loops and utility piping."},
+{s:"pw-gt",c:"PW-GT",f:"structure",n:"Profile Welder — Gantry",m:"Gantry travels · MIG",r:"Up to 8 × 4 × 2 m",d:"Gantry MIG welding of long, straight seams on base skids and frames.",l:"Gantry-mounted MIG torch welds long, straight seams on base skids and frames.",st:[["MIG","Process"],["Gantry","Travel"],["MS","Material"],["Per job","Delivery"]],sp:[["Process","MIG / MAG, wire-fed"],["Material","Mild steel profiles and plate"],["Motion","Gantry carries the torch along the seam"],["Joints","Fillet, lap and butt"],["Envelope","2 × 2 × 2 m up to 8 × 4 × 2 m"],["Speeds","Traverse to 200 mm/s · weld 5–50 mm/s"],["Fixture","Long-bed supports, datum clamps"],["Control","7″ or 12″ HMI"]],u:[["Pump skids","Chilled-water and CDU pump bases"],["Equipment frames","Chiller, tank and exchanger frames"],["Header supports","Manifold and pipe-rack bases"],["Structural","Beams, channels, long sections"]],j:["Channel web to base plate","Fillet weld · MIG · torch travels on the gantry",[["Fillet pass A","joins web to plate, near side"],["Wire feed","continuous MIG wire through the torch"],["Fillet pass B","same weld on the far side"],["Shield gas","argon / CO₂ protects the pool"]]]},
+{s:"pw-ct",c:"PW-CT",f:"structure",n:"Profile Welder — Cantilever",r:"X 1–1.5 m / Y 0.5 m",d:"Open-access frame, panel and fabricated profile welding."},
+{s:"mpw",c:"MPW",f:"structure",n:"Mini Profile Welder",r:"Ø10–200 mm · profiles 250 mm",d:"Four-axis cell for linear, circular and rectangular profiles."},
+{s:"mlw",c:"MLW",f:"structure",n:"Mini Linear Welder",r:"150 mm linear travel",d:"Compact linear cell for busbars and short repetitive seams."},
+{s:"rbw",c:"RBW",f:"structure",n:"Racking Beam Welder",r:"Racking beams",d:"Dedicated welding cell for storage-racking beams and end connectors."}];
+const SY=Object.fromEntries(S.map(x=>[x.s,x]));
+const L="listed",G="suggested";
+const A=[
+{s:"data-centre",n:"Data Centre",title:"Data Centre Welding Solutions",t:"Engineer the cooling infrastructure.",d:"From rack-scale coolant distribution to prefabricated plant-room piping. Discover machines for the joints that keep high-density computing cool.",c:["Liquid cooling & CDU tubing","Headers & manifolds","Pipe spool fabrication","Support frames & utility assemblies"],h:["mpsw-v4","mpsw-v5","oaow","pow-v2"],x:[["mpsw-v2",L],["mpsw-v4",L],["mpsw-v5",L],["pow-v2",L],["pow-v1",L],["ow-8g",L],["mfhw-v1",L],["mpsw-v1",L],["pw-gt",L],["oaow",L],["mcw-v1",L],["mcw-v2",L],["mpsw-v3",G],["psw",G],["mow-v1",G],["mow-v2",G],["mfhw-v2",G],["fhw",G],["mbw",G],["cbw",G],["pw-ct",G],["mpw",G],["mlw",G]]},
+{s:"bess",n:"BESS",title:"BESS Welding Solutions",t:"Three machines. One container.",d:"Battery racks, top and bottom frames, and doors with child parts — the welded structure of a lithium-ion battery container, built by Nikit profile welders with fixtures.",c:["Battery enclosures & racks","Structural base & roof frames","Doors, brackets & child parts","Busbar & short seams"],h:["pw-gt","pw-ct","mpw","mlw"],x:[["pw-gt",L],["pw-ct",G],["mpw",G],["mlw",G],["rbw",G],["cbw",G]]},
+{s:"hose",n:"Hose",title:"Hose Welding Solutions",t:"Precision at every connection.",d:"Dedicated systems for corrugated metal hose, end fittings, collars, flanges and bellows. From compact assemblies to long-length flexible connectors.",c:["Small-bore hose assemblies","Larger-bore hose assemblies","Long-length hose welding","Bellows & expansion joints"],h:["mfhw-v1","mfhw-v2","fhw","mbw"],x:[["mfhw-v1",L],["mfhw-v2",G],["fhw",G],["mbw",G]]},
+{s:"oil-gas",n:"Oil & Gas",title:"Oil & Gas Welding Solutions",t:"Leak-tight under pressure.",d:"Process and utility spools, instrumentation and sampling ports, and large-bore headers welded to a repeatable, logged procedure.",c:["Process & utility spools","Instrumentation & sampling ports","Large-bore headers","Vessels & large pipe"],h:["mpsw-v5","pow-v2","psw","cbw"],x:[["mpsw-v1",L],["mpsw-v2",L],["mpsw-v4",L],["mpsw-v5",L],["pow-v1",L],["pow-v2",L],["psw",G],["cbw",G],["mpsw-v3",G],["oaow",G]]},
+{s:"semiconductor",n:"Semiconductor",title:"Semiconductor Welding Solutions",t:"Purity you can log.",d:"High-purity tubing, gas-delivery manifolds and vacuum assemblies — purge-perfect roots and a full weld record for every joint.",c:["High-purity tubing","Gas delivery manifolds","Vacuum assemblies","UHP flexible hose"],h:["mfhw-v1","ow-8g","mow-v2","pow-v1"],x:[["mfhw-v1",L],["ow-8g",G],["mow-v1",G],["mow-v2",G],["pow-v1",G],["mfhw-v2",G]]},
+{s:"hydraulic",n:"Hydraulic",title:"Hydraulic Welding Solutions",t:"Built for burst pressure.",d:"High-pressure boom pipes, hydraulic tanks and flex-hose assemblies welded with full penetration and traceable parameters.",c:["Excavator boom pipes","Hydraulic tanks & vessels","Hydraulic flex-hose","Tube-to-flange assemblies"],h:["ow-8g","mpsw-v4","mfhw-v1","mpsw-v1"],x:[["ow-8g",L],["mpsw-v4",L],["mfhw-v1",L],["mpsw-v1",G],["mcw-v1",G],["cbw",G]]},
+{s:"hvac",n:"HVAC",title:"HVAC & District Cooling Welding Solutions",t:"Chilled water, delivered leak-free.",d:"Chilled-water spools, gas outlet headers and large-bore district piping — from short fitting sets to 24″ mains.",c:["Chilled-water spools","Gas outlet headers","Large-bore district piping","Plant-room fitting sets"],h:["mpsw-v2","mpsw-v5","pow-v2","ow-8g"],x:[["mpsw-v1",L],["mpsw-v2",L],["mpsw-v4",L],["mpsw-v5",L],["pow-v1",L],["pow-v2",L],["ow-8g",L],["psw",G],["mpsw-v3",G],["oaow",G]]},
+{s:"medical",n:"Medical & Pharma",title:"Medical & Pharma Welding Solutions",t:"Validated joints. Full data logs.",d:"Med-gas tube systems, process skid spools and multi-port headers with automated purge and a parameter record for every weld.",c:["Med-gas tube systems","Process skid spools","Multi-port headers","Campus utility distribution"],h:["ow-8g","mpsw-v2","pow-v1","mpsw-v1"],x:[["mpsw-v1",L],["mpsw-v2",L],["mpsw-v4",L],["mpsw-v5",L],["pow-v1",L],["pow-v2",L],["ow-8g",L],["mow-v1",G],["mow-v2",G]]},
+{s:"fire-safety",n:"Fire Safety",title:"Fire Safety Welding Solutions",t:"Certified suppression piping.",d:"Suppression manifolds, branch spools and system piping welded to repeat pitch and penetration, joint after joint.",c:["Suppression manifolds","Fabricated branch spools","System piping","Header ports"],h:["pow-v2","ow-8g","mpsw-v1","mpsw-v2"],x:[["pow-v1",L],["pow-v2",L],["ow-8g",L],["mpsw-v1",L],["mpsw-v2",G],["psw",G]]},
+{s:"aerospace-defence",n:"Aerospace & Defence",title:"Aerospace & Defence Welding Solutions",t:"Flight-grade fluid transfer.",d:"Hydraulic and fuel flex-hose, metal-braided end fittings and cryogenic propellant lines with repeatable purge quality.",c:["Hydraulic & fuel flex-hose","Metal-braided end fittings","Cryogenic propellant lines","Precision tube assemblies"],h:["mfhw-v1","mfhw-v2","mbw","ow-8g"],x:[["mfhw-v1",L],["mfhw-v2",G],["mbw",G],["ow-8g",G],["mow-v1",G]]},
+{s:"heat-exchangers",n:"Heat Exchangers",title:"Heat Exchanger Welding Solutions",t:"Precision tube-to-header work.",d:"Heat-exchanger connections, reducers and tube-to-header joints with full penetration and a clean, purged root.",c:["Tube-to-header joints","Heat-exchanger connections","Reducers & flanges","Header ports"],h:["ow-8g","mpsw-v4","mcw-v1","pow-v1"],x:[["ow-8g",L],["mpsw-v4",L],["mcw-v1",G],["mcw-v2",G],["pow-v1",G]]},
+{s:"structural",n:"Structural",title:"Structural & Frame Welding Solutions",t:"Rigid frames. Straight seams.",d:"Base skids, equipment frames, storage racking, profiles and busbars — long seams welded flat, square and ready to mount.",c:["Base skids & equipment frames","Storage racking beams","Profiles & panels","Busbars & short seams"],h:["pw-gt","rbw","pw-ct","mpw"],x:[["pw-gt",L],["rbw",L],["pw-ct",L],["mpw",L],["mlw",L],["cbw",G]]}];
+const AP=Object.fromEntries(A.map(a=>[a.s,a]));
+const MX=[["mpsw-v2","MPSW Version 2 TIG","Cooling network transitions",4,10,"SS","45 days"],["mpsw-v4","MPSW Version 4 TIG","Heat exchanger connections",6,16,"SS","50 days"],["mpsw-v5","MPSW Version 5 MIG","Main chilled water headers",12,24,"MS","50 days"],["pow-v2","Port Branch Welder","Distribution piping",4,10,"SS","30 days"],["pow-v2","Port Branch Welder","Cooling tower condenser headers",12,24,"MS","30 days"],["pow-v1","Port Welder","CDU piping & headers",2,4,"SS","30 days"],["mpsw-v2","MPSW Version 2 TIG","Mechanical room pipe routing",4,10,"SS","45 days"],["pow-v2","Regular Port Welder","Pump skid piping",6,16,"SS","30 days"],["ow-8g","Orbital & MFHW","Instrumentation & monitoring lines",.5,1.5,"SS","20–40 days"],["pw-gt","Profile Welder MIG","Base skid frames",null,null,"MS","On request"]];
+const XPP=[[14.5,36],[14,53.5],[20,62],[36,40],[64.5,23],[77.5,29.5],[84.5,57],[61.5,53],[72.5,70],[50.5,88]];
+const XPD=["Reducer-to-flange welded assemblies that transition flow in the chilled-water lines.","Double-flanged reducer spools for heat-exchanger and manifold transitions.","Long flanged pipe spools for main headers, pump discharge and large-diameter networks.","Branched stainless headers and tee spools distributing chilled water across server-hall zones.","Large-diameter supply and return risers with flanged headers for the cooling-tower loop.","High-purity stainless headers and precision spools that connect the coolant distribution units.","Elbow-to-flange welded assemblies for directional flow and tight plant-room routing.","Heavy-wall suction and discharge manifolds, reducers and flanged spools for pump skids.","Small-diameter tubing for pressure sensing, control loops and leak detection.","Welded mild-steel base frames for pumps, CDUs and chillers, built from channel and plate."];
+const REEL=[["Pipe-Spool-Welder.webp","Pipe spool welding","Elbows, reducers and flanged spools for chilled-water and process loops.","mpsw-v5"],["MFHW.webp","Mini Flexi Hose Welder","Collars, connectors and end fittings on flexible metal hose — hose rotates under a fixed torch.","mfhw-v1"],["Orbital-Welder-Enclosure.webp","Orbital Welder — 8th Gen","Enclosed orbital cell for high-pressure boom pipes and small-bore tube, AVC inbuilt.","ow-8g"],["Flexi-Hose-Welder.webp","Flexi Hose Welder","Rotating torch for long flexible hose assemblies and flange terminations.","fhw"]];
+const BESS=[["bess-m01","Machine 01","Battery rack welder","Rack frame — upright + shelf rail · profile welder with datum-controlled rack nest",275,"4 h 35 min","24 racks · 9 rows · 38 s per row"],["bess-m02","Machine 02","Frame profile welder","Base and roof frames · gantry on a large bed, 2×2×2 m up to 8×4×2 m",126,"2 h 6 min","roof 41.4 min + base 1 h 12 min + flip"],["bess-m03","Machine 03","Door and child-part welder","Doors, hinge and latch supports, brackets · two exchangeable fixtures",240,"≈ 4 h","all doors and child parts, tentative"]];
+const COUNTRIES=["India · Global HQ","USA","Canada","Mexico","Ecuador","France","Netherlands","Israel","UAE","South Korea","Malaysia","South Africa","Australia"];
+const LINES=[["Email","nikit@nikitengineers.in"],["Sales","+91 9148 998 749"],["Support","+91 9148 998 006"],["Trials","+91 914 8998 748"],["Hours","Mon – Sat · 9:30 AM – 6 PM IST"],["Factory","C 88, Harohalli Industrial Area, 1st Phase, Kanakapura Taluk, Ramanagara District, Bengaluru 562112"]];
+const CENTRES=[["India","Experience Centre · HQ","marketing@nikitengineers.in"],["American","Experience Centre","usmw@nikitengineers.in"],["European","Experience Centre","nikit@nikitengineers.in"],["Australian","Experience Centre","info@acerobotics.com.au"],["Mexican","Experience Centre","asalinas@regiomyt.com"],["South American","Experience Centre","gchiriboga@chiribogayjara.com"]];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const NS="http://www.w3.org/2000/svg";
+const sv=(t,a={})=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const pad=n=>String(n).padStart(2,"0");
+const imgOf=x=>x.i||x.s;
+const grad=k=>{const c=IMG[k]||["#eee","#ddd"];return `--t:${c[0]};--b:${c[1]}`};
+const smooth=reduce?"auto":"smooth";
+
+/* ---------- headline ---------- */
+$("h1").innerHTML=["Engineered","for","the","application."].map((w,i)=>`<span><b style="--i:${i}" class="${i===3?"chipw":""}">${w}</b></span>`).join(" ");
+
+/* ---------- number tween ---------- */
+const moving=new Map();
+function tween(el,to,ms=900,fmt=v=>Math.round(v)){cancelAnimationFrame(moving.get(el));const from=+el.dataset.v||0;el.dataset.v=to;
+  if(reduce){el.textContent=fmt(to);return}
+  const t0=performance.now(),tick=t=>{const p=Math.min(1,(t-t0)/ms),v=from+(to-from)*(1-(1-p)**4);el.textContent=fmt(v);if(p<1)moving.set(el,requestAnimationFrame(tick))};moving.set(el,requestAnimationFrame(tick))}
+
+/* ---------- isometric towers: height = systems per family ---------- */
+const Aw=60,Bd=30,BASE=430,FAMS=["flexi","rigid","structure"],TW={};
+(function build(){const s=$("scene"),floor=sv("g",{id:"floor"}),lines=[];
+  for(let i=-5;i<=5;i++)lines.push(`M${320+i*76-260} ${BASE-130}l520 260`,`M${320+i*76+260} ${BASE-130}l-520 260`);
+  const defs=sv("defs"),cp=sv("clipPath",{id:"disc"});cp.append(sv("ellipse",{cx:320,cy:BASE,rx:330,ry:108}));defs.append(cp);s.append(defs);
+  const g=sv("g",{"clip-path":"url(#disc)"});g.append(sv("path",{d:lines.join("")}));
+  [3,5,7,14,16,18].forEach((k,i)=>{const c=sv("circle",{r:3.4,fill:"#111214",class:"run"});c.style.cssText=`--d:${-i*1.4}s;offset-path:path("${lines[k]}")`;g.append(c)});
+  floor.append(g);s.append(floor);
+  FAMS.forEach((f,i)=>{const x=150+i*170,grp=sv("g",{class:"tower",transform:`translate(${x} ${BASE})`,tabindex:0,role:"button","aria-label":`${FAM[f]} systems`}),lift=sv("g",{class:"lift"}),t={grp,h:0};
+    grp.append(sv("path",{d:`M${-Aw} 0L0 ${Bd}L${Aw} 0L${Aw+50} 25L50 ${Bd+25}Z`,fill:"rgba(17,18,20,.13)"}));
+    grp.append(sv("path",{d:`M${-Aw} 0L0 ${-Bd}L${Aw} 0L0 ${Bd}Z`,fill:"none",stroke:"#111214","stroke-width":2,"stroke-dasharray":"6 6"}));
+    t.left=sv("path",{fill:"#111214"});t.right=sv("path",{fill:"#2c2f35"});t.seams=sv("path",{fill:"none",stroke:"#ffd21f","stroke-opacity":.45,"stroke-width":1.5});
+    t.cap=sv("path",{fill:"#ffffff",stroke:"#111214","stroke-width":3,"stroke-linejoin":"round"});
+    t.scan=sv("path",{d:`M${-Aw} 0L0 ${Bd}L${Aw} 0`,class:"scan",fill:"none",stroke:"#ffffff","stroke-width":4,"stroke-linejoin":"round"});t.scan.style.setProperty("--d",-i*.9+"s");
+    t.num=sv("text",{class:"n"});t.spark=sv("g");
+    for(let k=0;k<6;k++){const c=sv("circle",{r:2.2,fill:"#ffffff",class:"spk"});c.style.cssText=`--d:${k*.3+i*.2}s;--dx:${(k-2.5)*9}px;--dy:${-18-(k%3)*8}px`;t.spark.append(c)}
+    lift.append(t.left,t.right,t.seams,t.scan,t.cap,t.spark,t.num);grp.append(lift);
+    const lab=sv("text",{y:Bd+44,class:"cap-title"});lab.textContent=FAM[f];grp.append(lab);
+    t.sub=sv("text",{y:Bd+64,class:"s"});grp.append(t.sub);
+    const go=()=>{allState.fam=f;syncAllFam();drawAll();$("systems").scrollIntoView({behavior:smooth})};
+    grp.addEventListener("click",go);grp.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+    s.append(grp);TW[f]=t});
+})();
+function shape(t,h){t.left.setAttribute("d",`M${-Aw} ${-h}L0 ${Bd-h}L0 ${Bd}L${-Aw} 0Z`);t.right.setAttribute("d",`M0 ${Bd-h}L${Aw} ${-h}L${Aw} 0L0 ${Bd}Z`);
+  let seams="";for(let y=34;y<h-6;y+=34)seams+=`M${-Aw} ${-y}L0 ${Bd-y}L${Aw} ${-y}`;t.seams.setAttribute("d",seams);
+  t.cap.setAttribute("d",`M${-Aw} ${-h}L0 ${-h-Bd}L${Aw} ${-h}L0 ${Bd-h}Z`);t.num.setAttribute("y",-h-Bd-16);t.spark.setAttribute("transform",`translate(0 ${-h})`);t.scan.style.setProperty("--up",-h+"px")}
+const famCount=list=>{const c={flexi:0,rigid:0,structure:0};list.forEach(s=>c[SY[s].f]++);return c};
+function towers(list){const counts=famCount(list);
+  FAMS.forEach((f,i)=>{const t=TW[f],to=counts[f]?34+counts[f]/14*236:6,from=t.h;t.grp.classList.toggle("off",!counts[f]);
+    t.sub.textContent=counts[f]?`${counts[f]} system${counts[f]>1?"s":""}`:"not needed here";tween(t.num,counts[f],800);
+    if(reduce){shape(t,to);t.h=to;return}
+    const t0=performance.now()+i*90,tick=n=>{const p=Math.max(0,Math.min(1,(n-t0)/900)),e=1-(1-p)**4,h=from+(to-from)*e;shape(t,h);t.h=h;if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})}
+function heroPreview(slug){const a=AP[slug];const list=a?a.x.map(([s])=>s):S.map(x=>x.s);towers(list);tween($("total"),list.length,800);
+  $("totalLabel").textContent=a?`systems for ${a.n}`:"welding systems";
+  const nl=a?a.x.filter(([,f])=>f===L).length:0;$("totalSub").textContent=a?`${nl} catalogue-listed · ${a.x.length-nl} suggested — tap to open`:"across three engineering families"}
+
+/* hero application pills: hover previews, tap opens the application */
+$("apps").innerHTML=A.map(a=>`<button data-app="${a.s}">${esc(a.n)}<i>${a.x.length}</i></button>`).join("");
+$("apps").addEventListener("click",e=>{const b=e.target.closest("button");if(b)location.hash="a-"+b.dataset.app});
+$("apps").addEventListener("pointerover",e=>{const b=e.target.closest("button");if(b)heroPreview(b.dataset.app)});
+$("apps").addEventListener("focusin",e=>{const b=e.target.closest("button");if(b)heroPreview(b.dataset.app)});
+$("apps").addEventListener("pointerleave",()=>heroPreview(null));
+
+/* ---------- cards ---------- */
+function machineCard(x,fit,i){const fl=fit===L?`<span class="fit listed"><i></i>Catalogue-listed use</span>`:fit===G?`<span class="fit"><i></i>Suggested engineering fit</span>`:`<span class="fit ${x.sp?"listed":""}"><i></i>${x.sp?"Full catalogue specification":"Datasheet on request"}</span>`;
+  return `<button class="mc" style="--i:${Math.min(i,11)}" data-spec="${x.s}" aria-label="${esc(x.n)} — explore machine and specifications">
+   <span class="media" style="${grad(imgOf(x))}"><img decoding="async" src="img/${imgOf(x)}.webp" alt="" loading="lazy"></span>
+   <span class="mb"><span class="code">${esc(x.c)} <span>/ ${FAM[x.f]}</span></span><h3>${esc(x.n)}</h3><span class="rng">${esc(x.r)}</span><p>${esc(x.d)}</p>${fl}</span>
+   <span class="mf">Explore machine &amp; specifications <i>↗</i></span></button>`}
+function appCard(a,i){return `<a class="ac" href="#a-${a.s}"><span class="eye">Application / ${pad(i+1)}</span><h3>${esc(a.title)}</h3><p>${esc(a.c.slice(0,3).join(" · "))}</p>
+   <span class="thumbs">${a.h.map((s,k)=>`<span style="${grad(imgOf(SY[s]))};--k:${k}"><img decoding="async" src="img/${imgOf(SY[s])}.webp" alt="" loading="lazy"></span>`).join("")}</span>
+   <span class="foot"><span class="cnt">${a.x.length} systems to explore</span><span class="go" aria-hidden="true">↗</span></span></a>`}
+$("appCards").innerHTML=A.map(appCard).join("");
+function tilt(root){if(reduce||matchMedia("(hover: none)").matches)return;root.querySelectorAll(".mc").forEach(el=>{
+  el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.setProperty("--ry",x*5+"deg");el.style.setProperty("--rx",-y*5+"deg")});
+  el.addEventListener("pointerleave",()=>{el.style.setProperty("--ry","0deg");el.style.setProperty("--rx","0deg")})})}
+function paint(grid,html){grid.classList.remove("go2");void grid.offsetWidth;grid.innerHTML=html;if(!reduce)grid.classList.add("go2");tilt(grid)}
+const match=(x,q)=>!q||`${x.c} ${x.n} ${x.d} ${x.r}`.toLowerCase().includes(q);
+
+/* ---------- all systems (home) ---------- */
+const allState={fam:"",q:""};
+function syncAllFam(){$("allFam").innerHTML=`<button data-v="" aria-pressed="${!allState.fam}">All families<em>${S.length}</em></button>`+FAMS.map(f=>`<button data-v="${f}" aria-pressed="${allState.fam===f}">${FAM[f]}<em>${S.filter(x=>x.f===f).length}</em></button>`).join("")}
+function drawAll(){const q=allState.q.trim().toLowerCase(),rows=S.filter(x=>(!allState.fam||x.f===allState.fam)&&match(x,q));
+  $("allShown").textContent=`${rows.length} system${rows.length===1?"":"s"}`;
+  paint($("allGrid"),rows.length?rows.map((x,i)=>machineCard(x,"",i)).join(""):`<div class="none">No machine matches “${esc(allState.q)}”. Try a model code such as MPSW, POW or PW.</div>`)}
+$("allFam").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;allState.fam=b.dataset.v;syncAllFam();drawAll()});
+$("allFind").addEventListener("input",e=>{allState.q=e.target.value;drawAll()});
+
+/* ---------- shared blocks: data centre + BESS ---------- */
+function dcHTML(withHead=true){return `${withHead?`<div class="dch">
+  <div><span class="eye">Data Centre Series · FlowCore</span><h2 style="margin-top:16px">Critical cooling pipework, <span class="hl">welded and logged.</span></h2>
+   <p class="soft" style="margin-top:16px;font-size:17px;max-width:44em">From the external pump to the chip-cooling loop — ten welded components behind every facility. Tap a number to see the Nikit machine that welds it.</p></div>
+  <div class="dcside"><div class="facts"><div><div class="num">¼″–24″</div><span>Pipe range</span></div><div><div class="num">SS · MS</div><span>304 / 316 / 316L and mild steel</span></div><div><div class="num">20 days</div><span>Fastest delivery</span></div></div>
+   <div class="btns" style="margin-top:16px"><a class="cta" href="#a-data-centre">All ${AP["data-centre"].x.length} Data Centre systems <span class="ar">↗</span></a>${window.NIKIT_PDF?`<a class="ghost" href="catalogues/Nikit-Data-Centre-Catalogue-2026-27.pdf" target="_blank" rel="noopener">Catalogue PDF ↗</a>`:""}</div></div></div>`:""}
+  ${explorerHTML()}
+  <div class="matrix obs">
+   <div class="mx-head">
+    <div><h3>Component → machine selector</h3><p class="soft" style="font-size:15px;margin-top:6px;max-width:48em">Pipe size each machine covers on the 0–24″ scale, from the 2026–27 Data Centre catalogue. Tap any row to open that machine.</p></div>
+    <div class="mx-stats"><div><b>${MX.length}</b><span>Welded components</span></div><div><b>${new Set(MX.map(r=>r[0])).size}</b><span>Machines</span></div><div><b>24″</b><span>Largest pipe size</span></div></div>
+   </div>
+   <div class="mx-ticks">${[0,4,8,12,16,20,24].map(v=>`<span style="left:${v/24*100}%">${v}″</span>`).join("")}</div>
+   <div class="mx-scroll"><div class="mx">
+   ${MX.map(([s,m,c,a,b,mat,d],i)=>{const k=imgOf(SY[s]);return `<button class="mxr ${mat.toLowerCase()}" style="--i:${i}" data-spec="${s}" aria-label="${esc(m)} for ${esc(c)} — view machine">
+    <span class="mxr-no">${String(i+1).padStart(2,"0")}</span>
+    <span class="mxr-th" style="${grad(k)}"><img decoding="async" src="img/${k}.webp" alt="" loading="lazy"></span>
+    <span class="mxr-info"><b>${esc(m)}</b><span>${esc(c)}</span></span>
+    <span class="mxr-track${a==null?" nil":""}">${a==null?`<em>Frames — any section</em>`:`<i class="${mat.toLowerCase()}" style="--l:${a/24*100}%;--w:${(b-a)/24*100}%"><b>${a}″–${b}″</b></i>`}</span>
+    <span class="mxr-mat ${mat.toLowerCase()}">${mat}</span><span class="mxr-d">${esc(d)}</span><span class="mxr-go" aria-hidden="true">↗</span></button>`}).join("")}
+   </div></div>
+   <div class="legend"><span><i></i>Stainless steel (SS)</span><span><i class="ms"></i>Mild steel (MS)</span></div></div>`}
+function bessHTML(withHead=true){return `${withHead?`<div class="two">
+  <div class="fig" data-lb="img/bess-interior.webp" role="button" tabindex="0" aria-label="Enlarge the BESS container" style="background:#fff;box-shadow:none;border:1px solid var(--line)"><img decoding="async" src="img/bess-exploded.webp" alt="Exploded BESS 20 ft container showing the welded rack, frames and doors" loading="lazy"><span class="zoom">ENLARGE ↗</span></div>
+  <div><span class="eye">BESS · 20 ft lithium-ion container</span><h2 style="margin-top:16px">Three machines. <span class="hl">One container.</span></h2>
+   <p class="soft" style="margin-top:16px;font-size:17px">Battery racks, the top and bottom frames, and the doors with their child parts — the whole welded structure of a battery energy storage container, built by Nikit profile welders with dedicated fixtures before any equipment goes in.</p>
+   <div class="btns" style="margin-top:24px"><a class="cta" href="#a-bess">All BESS systems <span class="ar">↗</span></a>${window.NIKIT_PDF?`<a class="ghost" href="catalogues/Nikit-BESS-Container-Catalogue-2026-27.pdf" target="_blank" rel="noopener">Catalogue PDF ↗</a>`:""}</div></div></div>`:""}
+  <div class="bess-figs">${BESS.map(([k,no,h,sub,,time])=>`<div class="bm"><div class="media" style="${grad(k)}"><img decoding="async" src="img/${k}.webp" alt="${esc(h)}" loading="lazy"></div><div class="b"><small>${no}</small><h3>${esc(h)}</h3><p>${esc(sub)}</p><div class="t"><span>Time per container</span><b>${esc(time)}</b></div></div></div>`).join("")}</div>
+  <div class="gantt obs"><h3>Theoretical weld time per container</h3><p style="font-size:14.5px;margin-top:6px;color:#b4b7bd">The three cells run in parallel — so the longest bar sets the pace.</p>
+   ${BESS.map(([,no,h,,min,time,note],i)=>`<div class="g-row"><div><b>${no} · ${esc(h)}</b><small>${esc(note)}</small></div><div class="g-track"><i style="--w:${min/300*100}%;--i:${i}" data-v="${esc(time)}"></i></div></div>`).join("")}
+   <div class="g-axis"><span></span><div><span>0 h</span><span>1 h</span><span>2 h</span><span>3 h</span><span>4 h</span><span>5 h</span></div></div>
+   <div class="day"><b>One container in one day, tentatively, with the proposed profile welders.</b><a class="ybtn" href="#contact" data-pre="bess">Send us your drawings ↗</a></div></div>`}
+$("dcBlock").innerHTML=dcHTML();$("bessBlock").innerHTML=bessHTML();
+
+/* ---------- data centre pipework explorer ---------- */
+function explorerHTML(){return `<div class="xp" data-xp>
+  <div class="xp-stage"><img decoding="async" src="img/dc-plant.webp" alt="Data centre cooling plant — chiller plant, cooling towers, CDUs, server racks and pump skid">${MX.map((r,i)=>`<button class="hs" style="left:${XPP[i][0]}%;top:${XPP[i][1]}%;--d:${(i*.24).toFixed(2)}s" data-i="${i}" aria-label="${i+1}: ${esc(r[2])}">${i+1}</button>`).join("")}</div>
+  <div class="xp-card"><div class="xp-top"><div class="xp-no"></div><div class="xp-nav"><button type="button" data-step="-1" aria-label="Previous component">←</button><button type="button" data-step="1" aria-label="Next component">→</button></div></div>
+   <div class="xp-slot" aria-live="polite"></div><div class="xp-prog"><i></i></div></div></div>`}
+function initExplorers(root){root.querySelectorAll("[data-xp]:not([data-ready])").forEach(xp=>{xp.dataset.ready="1";let cur=0,timer=null,auto=!reduce;
+  const stage=xp.querySelector(".xp-stage"),slot=xp.querySelector(".xp-slot"),no=xp.querySelector(".xp-no"),bar=xp.querySelector(".xp-prog i");
+  const set=i=>{cur=(i+MX.length)%MX.length;const [s,,c,a,b,mat,d]=MX[cur],x=SY[s],k=imgOf(x);
+    stage.style.setProperty("--hx",XPP[cur][0]+"%");stage.style.setProperty("--hy",XPP[cur][1]+"%");
+    xp.querySelectorAll(".hs").forEach((el,q)=>el.classList.toggle("on",q===cur));
+    no.innerHTML=`${pad(cur+1)}<small> / ${MX.length}</small>`;
+    slot.innerHTML=`<div class="xp-body"><span class="eye">Component</span><h3>${esc(c.charAt(0).toUpperCase()+c.slice(1))}</h3><p>${esc(XPD[cur])}</p>
+     <button type="button" class="xp-m" data-spec="${s}"><span class="th" style="${grad(k)}"><img decoding="async" src="img/${k}.webp" alt=""></span><span><span>${esc(x.c)} · welded on</span><b>${esc(x.n)}</b></span><i aria-hidden="true">↗</i></button>
+     <div class="xp-chips"><div><span>Pipe size</span><b>${a==null?"Frames":`${a}″–${b}″`}</b></div><div><span>Material</span><b>${mat}</b></div><div><span>Delivery</span><b>${esc(d)}</b></div></div></div>`;
+    bar.classList.remove("run");void bar.offsetWidth;if(auto)bar.classList.add("run")};
+  const loop=()=>{clearTimeout(timer);if(auto)timer=setTimeout(()=>{set(cur+1);loop()},5000)};
+  const stop=()=>{auto=false;clearTimeout(timer);bar.classList.remove("run")};
+  xp.addEventListener("click",e=>{const hs=e.target.closest(".hs");if(hs){stop();set(+hs.dataset.i)}const st=e.target.closest("[data-step]");if(st){stop();set(cur+(+st.dataset.step))}});
+  xp.addEventListener("pointerenter",()=>{clearTimeout(timer);xp.classList.add("hold")});
+  xp.addEventListener("pointerleave",()=>{xp.classList.remove("hold");loop()});
+  set(0);loop()})}
+
+/* ---------- application view ---------- */
+const appState={s:"",fam:"",fit:"",q:""};
+function renderApp(slug){const a=AP[slug];if(!a)return false;const idx=A.indexOf(a);Object.assign(appState,{s:slug,fam:"",fit:"",q:""});
+  const split=a.title.replace(" Welding Solutions","");const fc=famCount(a.x.map(([s])=>s));const nl=a.x.filter(([,f])=>f===L).length;
+  $("appview").innerHTML=`<div class="hero av"><div class="glow"></div><div class="in">
+    <p class="crumbs"><a href="#home">Home</a> / <a href="#applications">Applications</a> / ${esc(a.title)}</p>
+    <div class="stage" style="padding-top:clamp(20px,3vw,36px)">
+      <div><span class="eye">Application / ${pad(idx+1)}</span>
+        <h1><span><b style="--i:0">${esc(split)}</b></span><br><span><b style="--i:1" class="chipw">Welding</b></span> <span><b style="--i:2" class="chipw">Solutions.</b></span></h1>
+        <p class="tag">${esc(a.t)}</p><p class="lede">${esc(a.d)}</p>
+        <div class="btns"><button class="cta" id="toList">Explore ${a.x.length} systems <span class="ar">↓</span></button><a class="ghost" href="#contact" data-pre="${a.s}">Discuss an application ↗</a></div></div>
+      <div class="mosaic">${a.h.map((s,k)=>{const x=SY[s];return `<button data-spec="${s}" style="${grad(imgOf(x))};--k:${k}" aria-label="${esc(x.n)}"><img decoding="async" src="img/${imgOf(x)}.webp" alt=""><span class="t">${esc(x.c)}</span></button>`}).join("")}</div>
+    </div></div></div>
+  <div class="dk" style="padding-block:28px"><div class="in comps">${a.c.map((c,i)=>`<div class="comp"><small>${pad(i+1)} / COMPONENT</small><b>${esc(c)}</b></div>`).join("")}</div></div>
+  <section class="dk" id="appList" style="padding-top:clamp(44px,5vw,72px)"><div class="in">
+    <div class="head"><div><span class="eye">Curated from the complete FlowCore range</span><h2>Find your <span class="y">welding system.</span></h2>
+      <p class="soft">All ${a.x.length} machines matched to ${esc(a.n.toLowerCase())} work — ${nl} listed for this use in the 2026–27 catalogues, ${a.x.length-nl} suggested engineering fits that need component and process validation.</p></div></div>
+    <div class="tools">
+      <div class="chips" id="avFam" role="group" aria-label="Engineering family"><button data-v="" aria-pressed="true">All families<em>${a.x.length}</em></button>${FAMS.filter(f=>fc[f]).map(f=>`<button data-v="${f}" aria-pressed="false">${FAM[f]}<em>${fc[f]}</em></button>`).join("")}</div>
+      <div class="chips" id="avFit" role="group" aria-label="Match type"><button data-v="" aria-pressed="true">All relevant systems<em>${a.x.length}</em></button><button data-v="listed" aria-pressed="false">Catalogue-listed use<em>${nl}</em></button><button data-v="suggested" aria-pressed="false">Suggested fit<em>${a.x.length-nl}</em></button></div>
+      <input class="find" id="avFind" type="search" placeholder="Search machine or model code" aria-label="Search machine or model code">
+    </div>
+    <p class="shown" id="avShown" aria-live="polite"></p>
+    <div class="grid" id="avGrid"></div>
+    <p class="foot-note">* Where earlier catalogue ranges differ from later revisions, confirm the current welding range with Nikit before specifying a machine. Catalogue images and figures are from the 2026–27 editions.</p>
+  </div></section>
+  ${slug==="data-centre"?`<section class="tint"><div class="in">${dcHTML(false)}</div></section>`:""}
+  ${slug==="bess"?`<section><div class="in">${bessHTML(false)}</div></section>`:""}
+  <section class="dk" style="padding-block:48px;border-top:1px solid var(--edge)"><div class="in"><div class="head" style="margin-bottom:18px"><div><span class="eye">More applications</span></div><a class="cta" href="#contact" data-pre="${a.s}" style="background:var(--y);color:var(--ink)">Discuss ${esc(a.n)} <span class="ar">↗</span></a></div>
+    <div class="more">${A.filter(o=>o!==a).map(o=>`<a href="#a-${o.s}">${esc(o.n)} · ${o.x.length}</a>`).join("")}</div></div></section>`;
+  const v=$("appview");
+  const drawAv=()=>{const q=appState.q.trim().toLowerCase();const rows=a.x.map(([s,fit])=>({x:SY[s],fit})).filter(({x,fit})=>(!appState.fam||x.f===appState.fam)&&(!appState.fit||fit===appState.fit)&&match(x,q));
+    $("avShown").textContent=`${rows.length} system${rows.length===1?"":"s"}`;
+    paint($("avGrid"),rows.length?rows.map(({x,fit},i)=>machineCard(x,fit,i)).join(""):`<div class="none">No machine matches. Clear the filters or search by model code.</div>`)};
+  ["avFam","avFit"].forEach(id=>$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;[...$(id).children].forEach(c=>c.setAttribute("aria-pressed",c===b));appState[id==="avFam"?"fam":"fit"]=b.dataset.v;drawAv()}));
+  $("avFind").addEventListener("input",e=>{appState.q=e.target.value;drawAv()});
+  $("toList").addEventListener("click",()=>$("appList").scrollIntoView({behavior:smooth}));
+  v.querySelector(".hero").addEventListener("pointermove",e=>{const r=e.currentTarget.getBoundingClientRect();e.currentTarget.querySelector(".glow").style.transform=`translate(${e.clientX-r.left}px,${e.clientY-r.top}px)`});
+  drawAv();bindLb(v);observe(v);initExplorers(v);return true}
+
+/* ---------- router: #a-<application>, #m-<machine>, anything else is the home page ---------- */
+function showView(which){["home","appview","mview"].forEach(id=>{$(id).hidden=id!==which});const el=$(which);el.classList.remove("view");void el.offsetWidth;el.classList.add("view")}
+function route(){const h=decodeURIComponent(location.hash.slice(1));
+  if(h.startsWith("a-")&&AP[h.slice(2)]){renderApp(h.slice(2));showView("appview");window.scrollTo(0,0);setNav("applications");return}
+  if(h.startsWith("m-")&&SY[h.slice(2)]){renderMachine(h.slice(2));showView("mview");window.scrollTo(0,0);setNav("systems");return}
+  const wasHome=!$("home").hidden;if(!wasHome)showView("home");
+  const t=h&&h!=="home"?document.getElementById(h):null;
+  if(t)requestAnimationFrame(()=>t.scrollIntoView({behavior:wasHome?smooth:"auto"}));else if(!wasHome||h==="home")window.scrollTo(0,0);
+  setNav(h)}
+function setNav(k){document.querySelectorAll("nav.nav a[data-k]").forEach(a=>a.classList.toggle("on",a.dataset.k===k))}
+window.addEventListener("hashchange",route);
+
+/* ---------- machine product page ---------- */
+const PHOTO={"mpsw-v5":"Pipe-Spool-Welder.webp","mow-v1":"photo-mow-v1.webp"};
+const RENDER=new Set(["mow-v1","mlw"]);
+const CAD={"mfhw-v1":"cad-mfhw-v1","mfhw-v2":"cad-mfhw-v2","ow-8g":"cad-ow-8g","fhw":"cad-fhw","mow-v1":"cad-mow-v1","mow-v2":"cad-mow-v2","mcw-v1":"cad-mcw-v1","mcw-v2":"cad-mcw-v2","cbw":"cad-cbw","pw-gt":"cad-pw-gt"};
+const SHEET=new Set(["mpsw-v1","mpsw-v2","mpsw-v3","mpsw-v4","mpsw-v5","psw","pow","ow-8g","mow-v1","mow-v2","mcw-v1","mcw-v2","cbw","mfhw-v1","mfhw-v2","fhw","mbw","oaow","pw-gt"]);
+function renderMachine(s){const x=SY[s];if(!x)return false;const k=imgOf(x);
+  const gal=[{src:`img/${k}.webp`,cls:"",lbl:RENDER.has(s)?"Render":CAD[s]?"Photo":"Machine",g:grad(k)}];
+  if(PHOTO[s])gal.push({src:`img/${PHOTO[s]}`,cls:"photo",lbl:RENDER.has(s)?"Photo":"In production"});
+  if(CAD[s])gal.push({src:`img/${CAD[s]}.webp`,cls:"",lbl:"3D model",g:grad(CAD[s])});
+  if(SHEET.has(k))gal.push({src:`img/app-${k}.webp`,cls:"sheet",lbl:"Application sheet"});
+  const used=A.map(a=>({a,f:(a.x.find(([q])=>q===s)||[])[1]})).filter(o=>o.f);
+  const rel=S.filter(o=>o.f===x.f&&o!==x).slice(0,4);
+  const i=S.indexOf(x),prev=S[(i-1+S.length)%S.length],next=S[(i+1)%S.length];
+  const keys=x.st||[[x.r,"Welding range"],[FAM[x.f].replace("FlowCore ",""),"Family"],[x.c,"Model code"],["On request","Datasheet"]];
+  const tabs=x.sp?[["spec","Specifications"],["joint","Typical joint"],["apps","Applications"]]:[["req","Datasheet"]];
+  $("mview").innerHTML=`<div class="in">
+   <p class="crumbs"><a href="#home">Home</a> / <a href="#systems">All systems</a> / ${FAM[x.f]} / ${esc(x.n)}</p>
+   <div class="ph">
+    <div><div class="stagebox ${gal[0].cls}" id="stage" style="${gal[0].g||""}" role="button" tabindex="0" aria-label="Enlarge image"><img decoding="async" src="${gal[0].src}" alt="${esc(x.n)}"><span class="zb" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6M11 8v6M8 11h6"/></svg></span></div>
+     ${gal.length>1?`<div class="gal" id="gal">${gal.map((g,j)=>`<button aria-pressed="${!j}" data-j="${j}" class="${g.cls==="photo"?"ph2":g.cls==="sheet"?"sh":""}" style="${g.g||""}"><img decoding="async" src="${g.src}" alt=""><small>${g.lbl}</small></button>`).join("")}</div>`:""}</div>
+    <div class="pi">
+     <div class="codeline"><span class="pill-y">${esc(x.c)}</span><span class="pill-k">${FAM[x.f]}</span></div>
+     <h1>${esc(x.n)}</h1>
+     <div class="rrow"><span class="num">${esc(x.r)}</span>${x.m?`<span class="mode">${esc(x.m)}</span>`:""}</div>
+     <p class="lead">${esc(x.l||x.d)}</p>
+     <div class="keys">${keys.map(([b,l])=>`<div><div class="num">${esc(b)}</div><span>${esc(l)}</span></div>`).join("")}</div>
+     <div class="btns"><a class="cta" href="#contact" data-mach="${s}">Request a quote <span class="ar">↗</span></a>${x.sp&&window.NIKIT_PDF?`<a class="ghost" href="catalogues/Nikit-Data-Centre-Catalogue-2026-27.pdf" target="_blank" rel="noopener">Catalogue PDF ↗</a>`:`<a class="ghost" href="#contact" data-mach="${s}">${x.sp?"Request catalogue":"Request datasheet"}</a>`}</div>
+     ${used.length?`<div class="used"><span class="pill-k" style="margin-right:4px">Used in</span>${used.map(o=>`<a class="${o.f===L?"listed":""}" href="#a-${o.a.s}">${esc(o.a.n)}</a>`).join("")}</div>`:""}
+    </div></div></div>
+  <div class="tabsbar"><div class="in" role="tablist">${tabs.map(([id,t],j)=>`<button role="tab" aria-selected="${!j}" data-t="${id}">${t}</button>`).join("")}</div></div>
+  ${x.sp?`<div class="pane" data-p="spec"><div class="in"><div class="spec2">${x.sp.map(([kk,v])=>`<div class="row"><span class="k">${esc(kk)}</span><span>${esc(v)}</span></div>`).join("")}</div></div></div>
+  <div class="pane" data-p="joint" hidden><div class="in"><div class="jhead"><h3>${esc(x.j[0])}</h3><p>${esc(x.j[1])}</p></div><ol class="steps">${x.j[2].map(([b,d])=>`<li><b>${esc(b)}</b><span>${esc(d)}</span></li>`).join("")}</ol></div></div>
+  <div class="pane" data-p="apps" hidden><div class="in"><div class="usegrid">${x.u.map(([b,d])=>`<div><b>${esc(b)}</b><span>${esc(d)}</span></div>`).join("")}</div></div></div>`
+  :`<div class="pane" data-p="req"><div class="in"><div class="req2"><div><h3>Full datasheet on request</h3><p>Send your component drawing and target cycle time — we'll confirm the current welding range for the ${esc(x.c)}, share the datasheet and propose a proof weld.</p></div><a class="cta" href="#contact" data-mach="${s}">Request datasheet <span class="ar">↗</span></a></div></div></div>`}
+  <section class="dk" style="padding-block:clamp(48px,6vw,80px)"><div class="in">
+   <div class="head" style="margin-bottom:24px"><div><span class="eye">More from ${FAM[x.f]}</span><h2 style="font-size:clamp(28px,3vw,40px)">Related systems</h2></div><a class="cta" href="#systems" style="background:var(--y);color:var(--ink)">All ${S.length} systems <span class="ar">↗</span></a></div>
+   <div class="grid" id="relGrid"></div>
+   <div class="pnav"><a href="#m-${prev.s}"><small>← Previous</small><b>${esc(prev.n)}</b></a><a href="#m-${next.s}"><small>Next →</small><b>${esc(next.n)}</b></a></div>
+  </div></section>`;
+  paint($("relGrid"),rel.map((o,j)=>machineCard(o,"",j)).join(""));
+  const stage=$("stage");
+  const show=j=>{const g=gal[j];stage.className="stagebox "+g.cls;stage.setAttribute("style",g.g||"");const im=stage.querySelector("img");im.style.animation="none";void im.offsetWidth;im.style.animation="";im.src=g.src;if($("gal"))[...$("gal").children].forEach((b,q)=>b.setAttribute("aria-pressed",q===j))};
+  if($("gal"))$("gal").addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.j)});
+  stage.addEventListener("click",()=>openLb(stage.querySelector("img").src));
+  stage.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openLb(stage.querySelector("img").src)}});
+  const tb=$("mview").querySelector(".tabsbar");
+  tb.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tb.querySelectorAll("button").forEach(q=>q.setAttribute("aria-selected",q===b));$("mview").querySelectorAll(".pane").forEach(p=>{p.hidden=p.dataset.p!==b.dataset.t})});
+  return true}
+document.addEventListener("click",e=>{const sp=e.target.closest("[data-spec]");if(sp){e.preventDefault();location.hash="m-"+sp.dataset.spec}
+  const m=e.target.closest("[data-mach]");if(m)$("fMach").value=m.dataset.mach;
+  const pre=e.target.closest("[data-pre]");if(pre)$("fApp").value=pre.dataset.pre});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("lb").classList.contains("open"))closeLb()});
+
+/* ---------- reel ---------- */
+let ri=0,rt=null;
+$("reelBox").innerHTML=REEL.map(([f,h,p,s],i)=>`<figure class="${i?"":"on"}"><img decoding="async" src="img/${f}" alt="${esc(h)} — Nikit machine photograph"${i?' loading="lazy"':""}><figcaption><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div><button class="ybtn" data-spec="${s}">Explore machine ↗</button></figcaption></figure>`).join("");
+$("reelTabs").innerHTML=REEL.map(([,h,,s],i)=>`<button class="${i?"":"on"}" data-i="${i}">${esc(h)}<small>${esc(SY[s].c)}</small></button>`).join("");
+function showReel(i){ri=(i+REEL.length)%REEL.length;[...$("reelBox").children].forEach((f,k)=>f.classList.toggle("on",k===ri));[...$("reelTabs").children].forEach((b,k)=>{b.classList.remove("on");if(k===ri){void b.offsetWidth;b.classList.add("on")}});clearTimeout(rt);if(!reduce)rt=setTimeout(()=>showReel(ri+1),6000)}
+$("reelTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)showReel(+b.dataset.i)});
+$("reelBox").addEventListener("pointerenter",()=>{clearTimeout(rt);$("reelTabs").classList.add("hold")});
+$("reelBox").addEventListener("pointerleave",()=>{$("reelTabs").classList.remove("hold");showReel(ri)});
+
+/* ---------- lists + contact ---------- */
+$("ctry").innerHTML=COUNTRIES.map((c,i)=>`<span class="${i?"":"hq"}">${esc(c)}</span>`).join("");
+const ICO_COPY='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>',ICO_OK='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>';
+$("lines").innerHTML=LINES.slice(0,4).map(([k,v])=>`<div class="cl"><div><small>${k}</small><b>${esc(v)}</b></div><button class="ic-btn" type="button" data-copy="${esc(v)}" aria-label="Copy ${k.toLowerCase()}">${ICO_COPY}</button></div>`).join("")+`<p class="ctmeta">${esc(LINES[4][1])}<br>${esc(LINES[5][1])}</p>`;
+$("centres").innerHTML=CENTRES.map(([n,,e],i)=>`<div class="xt"><div class="xthead"><span class="rl"><i style="--d:${(i*.4).toFixed(1)}s"></i>Experience centre</span>${i?"":`<span class="tag">Global HQ</span>`}</div><span class="rg">${esc(n)}</span><div class="em"><b>${esc(e)}</b><button class="ic-btn" type="button" data-copy="${esc(e)}" aria-label="Copy ${esc(n)} email">${ICO_COPY}</button></div></div>`).join("");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const v=b.dataset.copy;
+  const ok=()=>{const t=b.innerHTML;b.innerHTML=b.classList.contains("ic-btn")?ICO_OK:"Copied";b.classList.add("ok");setTimeout(()=>{b.innerHTML=t;b.classList.remove("ok")},1400)};
+  const sel=()=>{const t=b.closest(".cl,.xt,.sent");const n=t&&t.querySelector("b,pre");if(!n)return;const r=document.createRange();r.selectNodeContents(n);const s=getSelection();s.removeAllRanges();s.addRange(r)};
+  try{navigator.clipboard.writeText(v).then(ok,sel)}catch(_){sel()}});
+$("fApp").innerHTML=`<option value="">Not sure yet</option>`+A.map(a=>`<option value="${a.s}">${esc(a.n)}</option>`).join("");
+$("fMach").innerHTML=`<option value="">Not sure yet</option>`+S.map(x=>`<option value="${x.s}">${esc(x.c)} — ${esc(x.n)}</option>`).join("");
+$("fnote").textContent=window.NIKIT_LIVE?"Opens your email app, addressed to nikit@nikitengineers.in.":"Prepares your enquiry for nikit@nikitengineers.in.";
+$("form").addEventListener("submit",e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));
+  if(!d.name.trim())return $("fName").focus();if(!/^\S+@\S+\.\S+$/.test(d.email))return $("fMail").focus();
+  const subject=`Enquiry — ${d.app?AP[d.app].n:"application"}${d.machine?" / "+SY[d.machine].c:""}`;
+  const body=`Name: ${d.name}\nCompany: ${d.company||"—"}\nEmail: ${d.email}\nCountry: ${d.country||"—"}\nApplication: ${d.app?AP[d.app].n:"Not sure yet"}\nMachine: ${d.machine?SY[d.machine].n:"Not sure yet"}\n\n${d.msg||""}`;
+  if(window.NIKIT_LIVE)location.href=`mailto:nikit@nikitengineers.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const txt=`To: nikit@nikitengineers.in\nSubject: ${subject}\n\n${body}`;
+  $("sent").hidden=false;$("sent").innerHTML=`<b>${window.NIKIT_LIVE?"Your email app is opening with this enquiry.":"Enquiry ready."}</b> If it doesn't go through, copy it and send it to nikit@nikitengineers.in.<pre style="white-space:pre-wrap;font:inherit;margin:12px 0">${esc(txt)}</pre><button class="cp" type="button" data-copy="${esc(txt)}">Copy enquiry</button>`});
+
+/* ---------- lightbox ---------- */
+function openLb(src){$("lb").querySelector("img").src=src;$("lb").classList.add("open")}
+function closeLb(){$("lb").classList.remove("open")}
+$("lb").addEventListener("click",e=>{if(e.target.tagName!=="IMG")closeLb()});
+function bindLb(root){root.querySelectorAll("[data-lb]").forEach(f=>{f.addEventListener("click",()=>openLb(f.dataset.lb));f.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openLb(f.dataset.lb)}})})}
+
+/* ---------- chrome ---------- */
+$("menu").addEventListener("click",()=>{const o=$("nav").classList.toggle("open");$("menu").setAttribute("aria-expanded",o)});
+$("nav").addEventListener("click",e=>{if(e.target.closest("a"))$("nav").classList.remove("open")});
+addEventListener("scroll",()=>$("topbar").classList.toggle("sc",scrollY>8),{passive:true});
+const hero=document.querySelector("#home .hero");
+hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect();hero.querySelector(".glow").style.transform=`translate(${e.clientX-r.left}px,${e.clientY-r.top}px)`});
+
+/* play chart animations as sections arrive (content is already visible) */
+let io=null;
+function observe(root){if(!("IntersectionObserver" in window)||reduce)return;
+  if(!io)io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const t=en.target;io.unobserve(t);
+    if(t.id==="kpis")t.querySelectorAll("[data-to]").forEach(n=>{const to=+n.dataset.to,suf=n.dataset.suffix||"";n.dataset.v=n.hasAttribute("data-plain")?to-49:0;tween(n,to,1400,v=>Math.round(v)+suf)});
+    else t.classList.add("go")}),{threshold:.2});
+  root.querySelectorAll(".obs,#kpis,#pillars").forEach(el=>io.observe(el))}
+
+bindLb(document);initExplorers(document);syncAllFam();drawAll();heroPreview(null);showReel(0);observe(document);route();
+</script>
+</body>
+</html>
