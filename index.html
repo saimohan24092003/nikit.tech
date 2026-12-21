@@ -50,6 +50,14 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 nav.nav{display:flex;align-items:center;gap:4px}
 nav.nav a{font:600 15px/1 var(--body);text-decoration:none;padding:12px 13px;border-radius:10px;transition:background .25s}
 nav.nav a:hover,nav.nav a.on{background:rgba(17,18,20,.09)}
+.nav-dropdown{position:relative}
+.nav-dropdown summary{cursor:pointer;list-style:none;font:600 15px/1 var(--body);padding:12px 13px;border-radius:10px}
+.nav-dropdown summary::-webkit-details-marker{display:none}
+.nav-dropdown summary::after{content:" ▾"}
+.nav-dropdown summary:hover,.nav-dropdown[open] summary{background:rgba(17,18,20,.09)}
+.nav-dropdown .dropdown-links{position:absolute;top:100%;left:0;width:310px;padding:8px;background:var(--ink);border:1px solid rgba(255,210,31,.35);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:5}
+nav.nav .dropdown-links a{display:block;color:#fff;line-height:1.4}
+nav.nav .dropdown-links a:hover,nav.nav .dropdown-links a:focus-visible{background:var(--y);color:var(--ink)}
 .cta{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--y);font:600 15px/1 var(--body);text-decoration:none;border:0;border-radius:12px;padding:15px 20px;min-height:48px;transition:transform .2s var(--ease),background .25s}
 .cta:hover{transform:translateY(-2px);background:#000}
 .cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,210,31,.35),transparent);transform:skewX(-18deg);animation:shine 3.4s 1.4s infinite}
@@ -61,7 +69,7 @@ nav.nav .cta{margin-left:8px;padding:13px 18px;min-height:44px}
 .menu{display:none;background:rgba(17,18,20,.08);border:0;border-radius:10px;width:48px;height:48px}
 .menu span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto}
 @media(max-width:1000px){nav.nav{display:none;position:absolute;top:calc(100% + 6px);left:0;right:0;flex-direction:column;align-items:stretch;background:var(--ink);border-radius:16px;padding:10px;gap:2px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
- nav.nav.open{display:flex}nav.nav a{color:#fff;font-size:18px;padding:16px}nav.nav a:hover,nav.nav a.on{background:rgba(255,255,255,.08)}nav.nav .cta{background:var(--y);color:var(--ink);margin:8px 0 0}.menu{display:block}}
+ nav.nav.open{display:flex;max-height:80vh;overflow-y:auto}nav.nav a{color:#fff;font-size:18px;padding:16px}nav.nav a:hover,nav.nav a.on{background:rgba(255,255,255,.08)}nav.nav .cta{background:var(--y);color:var(--ink);margin:8px 0 0}.menu{display:block}.nav-dropdown summary{color:#fff;font-size:18px;padding:16px}.nav-dropdown summary:hover,.nav-dropdown[open] summary{background:rgba(255,255,255,.08)}.nav-dropdown .dropdown-links{position:static;width:auto;background:rgba(255,255,255,.06);box-shadow:none}.nav-dropdown .dropdown-links a{font-size:16px;padding:12px 16px}}
 
 /* ===== views ===== */
 .view{animation:viewIn .6s var(--ease) both}
@@ -567,6 +575,11 @@ form.ctf{background:#fff;border-radius:0;padding:clamp(28px,4vw,60px);display:gr
     <a href="#systems" data-k="systems">All systems</a>
     <a href="#datacentre" data-k="datacentre">Data Centre</a>
     <a href="#bess" data-k="bess">BESS</a>
+    <details class="nav-dropdown"><summary>Manufacturing Divisions</summary><div class="dropdown-links">
+      <a href="https://www.cmmanifolds.com/">Manifold Manufacturing</a>
+      <a href="https://www.cew.in/">Build-to-Print Manufacturing for Fabs</a>
+      <a href="https://www.unitalfa.in/">Build-to-Print Manufacturing for Hydraulic Excavator</a>
+    </div></details>
     <a href="#company" data-k="company">Company</a>
     <a class="cta" href="#contact">Discuss your application <span class="ar">↗</span></a>
   </nav>
