@@ -297,7 +297,7 @@ function desk({ form, send, note, ready, err, key, label, noun, check, write }) 
     try { const r = await fetch(SENDER.url, { method: "POST", signal: stop.signal, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ access_key: SENDER.key, subject, from_name: "Nikit website", ...fields, botcheck: !!d.botcheck }) });
       ok = r.ok && (await r.json()).success === true; } catch (_) {}
     clearTimeout(timer); busy = false; send.disabled = false; send.textContent = LABEL;
-    if (ok) { form.reset(); try { sessionStorage.removeItem(key); } catch (_) {} tell("sent", `<b>Thank you, ${esc(name)}. Your ${noun} has been sent.</b> We'll reply to ${esc(d.email.trim())}.${more || ""}`); }
+    if (ok) { form.reset(); try { sessionStorage.removeItem(key); localStorage.setItem("nikit-sent", Date.now()); } catch (_) {} tell("sent", `<b>Thank you, ${esc(name)}. Your ${noun} has been sent.</b> We'll reply to ${esc(d.email.trim())}.${more || ""}`); }
     else tell("", `<b>We couldn't send your ${noun}.</b> Nothing you typed is lost. Press the button to try again, or send it by email.<p class="btns"><a class="btn line" href="${esc(mail)}">Send by email</a></p><pre>${esc(txt)}</pre>${copyBtn(txt, noun)}`);
     ready.focus({ preventScroll: true }); ready.scrollIntoView({ block: "nearest" }); });
   return save;
@@ -323,6 +323,21 @@ const line = k => (LINES.find(l => l[0] === k) || [])[1], dial = n => `<a href="
       const rows = [["Phone Number", v("phone")], ["Company", v("company")], ["Requirements", v("need")], ["Production Rate Per Hour", v("rate")], ["Weld Bead Required", v("bead")], ["Delivery Schedule", v("when")], ["Company Address", v("address")], ["Website", v("website")], ["Terms and Conditions", "Accepted"]];
       return { name, subject, fields: { name, email: d.email.trim(), ...Object.fromEntries(rows) }, body: [["Name", name], ["Email", d.email.trim()], ...rows].map(([k, t]) => `${k}: ${t}`).join("\n"),
         more: `<p class="btns"><a class="btn" href="${esc(`mailto:${INBOX}?subject=${encodeURIComponent("Drawings for " + subject)}`)}">Email your drawings</a></p>Or send them to ${INBOX}.` }; } });
+}
+
+/* ---------- the free weld form as a pop-up ---------- */
+{ /* the one form moves into the pop-up and back, so nothing typed is ever lost */
+  const pop = $("pop"), form = $("weldForm"), gap = document.createElement("div");
+  const read = (s, k) => { try { return window[s].getItem(k); } catch (_) { return null; } };
+  const home = () => { if (gap.isConnected) gap.replaceWith(form); };
+  const open = () => { gap.style.height = form.offsetHeight + "px"; form.replaceWith(gap); $("popBody").append(form); pop.showModal(); pop.scrollTop = 0; try { sessionStorage.setItem("nikit-pop", "1"); } catch (_) {} };
+  pop.addEventListener("close", home); $("popClose").addEventListener("click", () => pop.close()); addEventListener("hashchange", () => { if (pop.open) pop.close(); });
+  const quiet = () => read("sessionStorage", "nikit-pop") || Date.now() - (+read("localStorage", "nikit-sent") || 0) < POPUP.quietDays * 864e5;
+  const near = el => { const r = el.getBoundingClientRect(); return r.height > 0 && r.top < innerHeight * .8 && r.bottom > innerHeight * .2; };
+  /* never over the opening weld, an open picture or menu, or someone already at a form */
+  const busy = () => document.hidden || root.classList.contains("arc") || document.querySelector("dialog[open]") || $("top").classList.contains("open") || document.activeElement.matches("input,textarea,select") || near(form) || near($("form"));
+  const due = () => { if (quiet()) return; if (busy()) return setTimeout(due, 2000); open(); };
+  if (POPUP.seconds > 0 && !quiet()) setTimeout(due, POPUP.seconds * 1000);
 }
 
 /* ---------- application page ---------- */

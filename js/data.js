@@ -52,6 +52,9 @@ const INBOX="pradeep@nikit.tech";
    key = the access key Web3Forms sends to INBOX (made for being public, it is not a password).
    While key is empty, or on any address other than the hosts below, the form opens the visitor's email app instead. */
 const SENDER={key:"4bc56bbd-7ea5-4fbd-a43f-783379306a81",url:"https://api.web3forms.com/submit",hosts:["nikit.tech","www.nikit.tech"]};
+/* the free weld pop-up: opens this many seconds after the page loads, once per visit,
+   and stays away for quietDays after someone has sent a booking or an enquiry. seconds:0 turns it off. */
+const POPUP={seconds:15,quietDays:30};
 const LINES=[["Email",INBOX],["Sales","+91 9148 998 749"],["Support","+91 9148 998 006"],["Trials","+91 914 8998 748"],["Hours","Mon – Sat · 9:30 AM – 6 PM IST"],["Factory","C 88, Harohalli Industrial Area, 1st Phase, Kanakapura Taluk, Ramanagara District, Bengaluru 562112"]];
 const CENTRES=[["India","Experience Centre · HQ","marketing@nikitengineers.in"],["American","Experience Centre","usmw@nikitengineers.in"],["European","Experience Centre","nikit@nikitengineers.in"],["Australian","Experience Centre","info@acerobotics.com.au"],["Mexican","Experience Centre","asalinas@regiomyt.com"],["South American","Experience Centre","gchiriboga@chiribogayjara.com"]];
 const PHOTO={"mpsw-v5":"Pipe-Spool-Welder.webp","mow-v1":"mow-v2.webp"};
