@@ -278,32 +278,51 @@ $("fMach").innerHTML = `<option value="">Not sure yet</option>` + S.map(x => `<o
 document.addEventListener("click", e => { const b = e.target.closest("[data-copy]"); if (!b) return;
   const say = t => { b.textContent = t; setTimeout(() => { b.textContent = "Copy"; }, 1600); };
   try { navigator.clipboard.writeText(b.dataset.copy).then(() => say("Copied"), () => say("Select to copy")); } catch (_) { say("Select to copy"); } });
-{
-  const form = $("form"), KEY = "nikit-enquiry"; /* keeps an unfinished enquiry through a reload */
-  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify(Object.fromEntries(new FormData(form)))); } catch (_) {} };
-  try { const d = JSON.parse(sessionStorage.getItem(KEY) || "{}"); for (const k in d) if (form.elements[k]) form.elements[k].value = d[k]; } catch (_) {}
+/* one routine for both forms: check, send straight to the inbox, or fall back to the visitor's email app */
+function desk({ form, send, note, ready, err, key, label, noun, check, write }) {
+  const save = () => { try { sessionStorage.setItem(key, JSON.stringify(Object.fromEntries(new FormData(form)))); } catch (_) {} }; /* keeps an unfinished form through a reload */
+  try { const d = JSON.parse(sessionStorage.getItem(key) || "{}"); for (const k in d) if (form.elements[k] && form.elements[k].type !== "checkbox") form.elements[k].value = d[k]; } catch (_) {}
   form.addEventListener("input", save);
-  const live = !!SENDER.key && SENDER.hosts.includes(location.hostname), send = $("send"), ready = $("ready"), LABEL = live ? "Send enquiry" : "Prepare enquiry email"; let busy = false;
-  send.textContent = LABEL; if (live) $("sendNote").textContent = `Goes straight to ${INBOX}. Delivered by Web3Forms.`;
+  const live = !!SENDER.key && SENDER.hosts.includes(location.hostname), LABEL = live ? label[0] : label[1]; let busy = false;
+  send.textContent = LABEL; if (live) note.textContent = `Goes straight to ${INBOX}. Delivered by Web3Forms.`;
   const tell = (cls, html) => { ready.className = "ready wide " + cls; ready.hidden = false; ready.innerHTML = html; };
-  form.addEventListener("submit", async e => { e.preventDefault(); if (busy) return; const d = Object.fromEntries(new FormData(form)), err = $("err");
-    const bad = !d.name.trim() ? ["fName", "Add your name so we know who to reply to."] : !/^\S+@\S+\.\S+$/.test(d.email.trim()) ? ["fMail", "Enter a full email address, such as name@company.com."] : null;
-    err.hidden = !bad; if (bad) { err.textContent = bad[1]; $(bad[0]).focus(); return; }
-    const app = d.app ? AP[d.app].n : "Not sure yet", mach = d.machine ? SY[d.machine].n : "Not sure yet", subject = `Enquiry: ${d.app ? app : "application"}${d.machine ? " / " + SY[d.machine].c : ""}`;
-    const body = `Name: ${d.name}\nCompany: ${d.company || "-"}\nEmail: ${d.email}\nCountry: ${d.country || "-"}\nApplication: ${app}\nMachine: ${mach}\n\n${d.msg || ""}`;
+  form.addEventListener("submit", async e => { e.preventDefault(); if (busy) return; const d = Object.fromEntries(new FormData(form));
+    const bad = check(d); err.hidden = !bad; if (bad) { err.textContent = bad[1]; $(bad[0]).focus(); return; }
+    const { name, subject, fields, body, more } = write(d);
     const txt = `To: ${INBOX}\nSubject: ${subject}\n\n${body}`, mail = `mailto:${INBOX}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    if (!live) { tell("", `<b>Your enquiry is ready.</b> If your email app didn't open, copy this and send it to ${INBOX}.<pre>${esc(txt)}</pre>${copyBtn(txt, "enquiry")}`); location.href = mail; return; }
-    /* send it straight to the inbox; only a clear yes from the service counts as sent */
+    if (!live) { tell("", `<b>Your ${noun} is ready.</b> If your email app didn't open, copy this and send it to ${INBOX}.<pre>${esc(txt)}</pre>${copyBtn(txt, noun)}`); location.href = mail; return; }
+    /* only a clear yes from the service counts as sent */
     busy = true; send.disabled = true; send.textContent = "Sending"; ready.hidden = true;
     const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 20000); let ok = false;
-    try { const r = await fetch(SENDER.url, { method: "POST", signal: stop.signal, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ access_key: SENDER.key, subject, from_name: "Nikit website", name: d.name.trim(), email: d.email.trim(), company: d.company || "-", country: d.country || "-", application: app, machine: mach, message: d.msg || "-", botcheck: !!d.botcheck }) });
+    try { const r = await fetch(SENDER.url, { method: "POST", signal: stop.signal, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ access_key: SENDER.key, subject, from_name: "Nikit website", ...fields, botcheck: !!d.botcheck }) });
       ok = r.ok && (await r.json()).success === true; } catch (_) {}
     clearTimeout(timer); busy = false; send.disabled = false; send.textContent = LABEL;
-    if (ok) { form.reset(); try { sessionStorage.removeItem(KEY); } catch (_) {}
-      const sales = (LINES.find(l => l[0] === "Sales") || [])[1]; tell("sent", `<b>Thank you, ${esc(d.name.trim())}. Your enquiry has been sent.</b> We'll reply to ${esc(d.email.trim())}.${sales ? ` In a hurry? Call sales on <a href="tel:${sales.replace(/\s/g, "")}">${esc(sales)}</a>.` : ""}`); }
-    else tell("", `<b>We couldn't send your enquiry.</b> Nothing you typed is lost. Press the button to try again, or send it by email.<p class="btns"><a class="btn line" href="${esc(mail)}">Send by email</a></p><pre>${esc(txt)}</pre>${copyBtn(txt, "enquiry")}`);
+    if (ok) { form.reset(); try { sessionStorage.removeItem(key); } catch (_) {} tell("sent", `<b>Thank you, ${esc(name)}. Your ${noun} has been sent.</b> We'll reply to ${esc(d.email.trim())}.${more || ""}`); }
+    else tell("", `<b>We couldn't send your ${noun}.</b> Nothing you typed is lost. Press the button to try again, or send it by email.<p class="btns"><a class="btn line" href="${esc(mail)}">Send by email</a></p><pre>${esc(txt)}</pre>${copyBtn(txt, noun)}`);
     ready.focus({ preventScroll: true }); ready.scrollIntoView({ block: "nearest" }); });
+  return save;
+}
+const line = k => (LINES.find(l => l[0] === k) || [])[1], dial = n => `<a href="tel:${n.replace(/\s/g, "")}">${esc(n)}</a>`, mailOk = m => /^\S+@\S+\.\S+$/.test(m.trim());
+{
+  const save = desk({ form: $("form"), send: $("send"), note: $("sendNote"), ready: $("ready"), err: $("err"), key: "nikit-enquiry", label: ["Send enquiry", "Prepare enquiry email"], noun: "enquiry",
+    check: d => !d.name.trim() ? ["fName", "Add your name so we know who to reply to."] : !mailOk(d.email) ? ["fMail", "Enter a full email address, such as name@company.com."] : null,
+    write: d => { const app = d.app ? AP[d.app].n : "Not sure yet", mach = d.machine ? SY[d.machine].n : "Not sure yet", sales = line("Sales");
+      return { name: d.name.trim(), subject: `Enquiry: ${d.app ? app : "application"}${d.machine ? " / " + SY[d.machine].c : ""}`,
+        fields: { name: d.name.trim(), email: d.email.trim(), company: d.company || "-", country: d.country || "-", application: app, machine: mach, message: d.msg || "-" },
+        body: `Name: ${d.name}\nCompany: ${d.company || "-"}\nEmail: ${d.email}\nCountry: ${d.country || "-"}\nApplication: ${app}\nMachine: ${mach}\n\n${d.msg || ""}`,
+        more: sales ? ` In a hurry? Call sales on ${dial(sales)}.` : "" }; } });
   document.addEventListener("click", e => { const m = e.target.closest("[data-mach]"), a = e.target.closest("[data-app]"); if (m) $("fMach").value = m.dataset.mach; if (a) $("fApp").value = a.dataset.app; if (m || a) save(); });
+}
+{ /* free weld: the same questions as the "Book Weld Services" form on nikitengineers.in */
+  const trials = line("Trials"); if (trials) $("trialLine").innerHTML = `Rather talk it through? Call the trials team on ${dial(trials)}.`;
+  $("demoJoint").innerHTML = joint([["Root", ""], ["Fill", ""], ["Cap", ""], ["Purge gas", ""]]).svg; once.observe($("demoJoint"));
+  desk({ form: $("weldForm"), send: $("wSend"), note: $("wNote"), ready: $("wReady"), err: $("wErr"), key: "nikit-free-weld", label: ["Book my free weld", "Prepare booking email"], noun: "booking",
+    check: d => !d.first.trim() ? ["wFirst", "Add your first name."] : !d.last.trim() ? ["wLast", "Add your last name."] : (d.phone.match(/\d/g) || []).length < 7 ? ["wPhone", "Enter a full phone number, with the country code if you're outside India."]
+      : !mailOk(d.email) ? ["wMail", "Enter a full email address, such as name@company.com."] : !d.company.trim() ? ["wCo", "Add your company name."] : !d.need.trim() ? ["wReq", "Tell us what you need welded."] : !d.terms ? ["wOk", "Tick the box to accept the terms and conditions."] : null,
+    write: d => { const name = `${d.first.trim()} ${d.last.trim()}`, v = k => (d[k] || "").trim() || "Not given", subject = `Free weld: ${d.company.trim()}`;
+      const rows = [["Phone Number", v("phone")], ["Company", v("company")], ["Requirements", v("need")], ["Production Rate Per Hour", v("rate")], ["Weld Bead Required", v("bead")], ["Delivery Schedule", v("when")], ["Company Address", v("address")], ["Website", v("website")], ["Terms and Conditions", "Accepted"]];
+      return { name, subject, fields: { name, email: d.email.trim(), ...Object.fromEntries(rows) }, body: [["Name", name], ["Email", d.email.trim()], ...rows].map(([k, t]) => `${k}: ${t}`).join("\n"),
+        more: `<p class="btns"><a class="btn" href="${esc(`mailto:${INBOX}?subject=${encodeURIComponent("Drawings for " + subject)}`)}">Email your drawings</a></p>Or send them to ${INBOX}.` }; } });
 }
 
 /* ---------- application page ---------- */

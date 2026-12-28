@@ -64,6 +64,8 @@ h1:focus{outline:none}
 .seam{position:absolute;left:0;bottom:-3px;height:6px;width:100%;opacity:0;pointer-events:none;overflow:hidden}
 .solid .seam{opacity:1}
 .seam i{display:block;height:100%;width:100%;transform:translateX(-100%);background:linear-gradient(90deg,transparent 30%,#ff7a00 70%,#fff1c4) right/90px 100% no-repeat,radial-gradient(circle at 0 3px,#f4f5f5 0 1.5px,#aab0b3 3px,#5d6467 4.6px,transparent 5px) 0 0/5px 6px,#8b9194}
+.top nav>*{flex:none}
+@media(min-width:1261px) and (max-width:1360px){.top nav>a:not(.btn),.top summary{padding-inline:5px}}
 @media(max-width:1260px){
   .burger{display:block}
   .top nav{position:fixed;inset:76px 0 0;flex-direction:column;align-items:stretch;gap:0;padding:12px clamp(18px,4.4vw,64px) 32px;background:var(--w);color:var(--k);font-size:22px;overflow-y:auto;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
@@ -331,21 +333,27 @@ h1:focus{outline:none}
 .lines div,.centres li{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:center;border-bottom:1px solid #2c3133;padding:8px 0;min-height:60px}
 .lines dt{width:4.5em;color:#9aa1a4}.lines dd{flex:1 1 170px;overflow-wrap:anywhere;line-height:1.4}
 .copy{border:1px solid #6d7477;background:none;color:inherit;border-radius:6px;min-height:44px;padding:6px 14px;font-size:15px}.copy:hover{background:var(--y);color:var(--k);border-color:var(--y)}
-form#form{background:var(--w);color:var(--k);border-radius:var(--r);padding:clamp(20px,3vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-form#form :focus-visible{outline-color:var(--k)}
+form:is(#form,#weldForm){background:var(--w);color:var(--k);border-radius:var(--r);padding:clamp(20px,3vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+form:is(#form,#weldForm) :focus-visible{outline-color:var(--k)}
 form h3{grid-column:1/-1;font-size:26px}.wide{grid-column:1/-1}
 label{font-weight:560;font-size:15px}
 label input,label select,label textarea{display:block;width:100%;min-height:50px;margin-top:6px;padding:11px 14px;font-size:16px;font-weight:400;border:1px solid #7d8487;border-radius:var(--r2);background:var(--w)}
 label textarea{resize:vertical;line-height:1.5}
-form#form .btn{background:var(--y);border-color:var(--y);color:var(--k);min-height:56px;font-size:17px}form#form .btn:hover{background:var(--k);border-color:var(--k);color:var(--w)}
+form:is(#form,#weldForm) .btn{background:var(--y);border-color:var(--y);color:var(--k);min-height:56px;font-size:17px}form:is(#form,#weldForm) .btn:hover{background:var(--k);border-color:var(--k);color:var(--w)}
 form .small{margin:0}
 .err{color:#a80f0f;font-weight:560}
-.ready{background:var(--steel);border-radius:var(--r2);padding:18px}.ready:focus{outline:none}.ready.sent{background:var(--k);color:var(--w)}.ready.sent b{display:block;font-size:20px;line-height:1.3;margin-bottom:6px}.ready.sent a{color:var(--y);white-space:nowrap}form#form .btn:disabled{background:var(--steel);border-color:var(--steel);color:var(--soft);cursor:progress}.ready .btns{margin:14px 0 4px}
+.ready{scroll-margin:18px;background:var(--steel);border-radius:var(--r2);padding:18px}.ready:focus{outline:none}.ready.sent{background:var(--k);color:var(--w)}.ready.sent b{display:block;font-size:20px;line-height:1.3;margin-bottom:6px}.ready.sent a{color:var(--y);white-space:nowrap}form:is(#form,#weldForm) .btn:disabled{background:var(--steel);border-color:var(--steel);color:var(--soft);cursor:progress}.ready .btns{margin:14px 0 4px}
 .ready pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;margin:12px 0}.ready .copy{border-color:var(--k)}
 .xh{font-size:clamp(24px,2.4vw,34px);margin-top:clamp(56px,7vw,104px)}
 .centres{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:0 clamp(24px,4vw,56px);margin-top:20px}
 .centres div{flex:1 1 180px;line-height:1.4}.centres b{display:block;font-weight:620}.centres span{color:#c3c8ca;overflow-wrap:anywhere;font-size:16px}
-@media(max-width:560px){form#form{grid-template-columns:minmax(0,1fr)}}
+label em{font-style:normal;font-weight:450;color:var(--soft)}
+.offer{position:sticky;top:112px}.offer .lead{max-width:30em}.demo.joint{display:block;margin:36px 0 0}.demo svg{max-width:560px}
+.ring-us{margin-top:22px;font-size:17px;line-height:1.5}.ring-us a{font-weight:640;white-space:nowrap}
+.terms{border-top:1px solid var(--line);padding-top:18px;font-size:14px}.terms p{color:var(--soft);line-height:1.5;margin-top:6px}
+.agree{display:flex;align-items:center;gap:12px;min-height:48px;margin-top:8px;cursor:pointer}.agree input{flex:none;width:24px;height:24px;min-height:0;margin:0;padding:0;accent-color:var(--k)}
+@media(max-width:860px){.offer{position:static}}
+@media(max-width:560px){form:is(#form,#weldForm){grid-template-columns:minmax(0,1fr)}}
 
 footer{background:var(--k);color:var(--w);padding-block:48px 40px}
 footer .in{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,2fr);gap:28px clamp(24px,4vw,56px);align-items:start;border-top:1px solid #2c3133;padding-top:48px}

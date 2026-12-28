@@ -29,6 +29,7 @@
     <nav id="nav" aria-label="Main">
       <a href="#applications">Applications</a>
       <a href="#systems">Systems</a>
+      <a href="#free-weld">Free weld</a>
       <a href="#datacentre">Data centre</a>
       <a href="#bess">BESS</a>
       <details id="divisions"><summary>Manufacturing divisions</summary><div>
@@ -104,6 +105,41 @@
     <p class="small">* Where earlier catalogue ranges differ from later revisions, confirm the current welding range with Nikit before specifying a machine.</p>
   </div></section>
 
+  <section class="band steel" id="free-weld"><div class="in">
+    <div class="split ct">
+      <div class="offer">
+        <h2>Book a free weld.</h2>
+        <p class="lead">Tell us about your joint. We'll weld it on a Nikit machine, so you can judge the result before you decide.</p>
+        <div class="joint demo" id="demoJoint"></div>
+        <p class="lead">We're all ears for projects that are exciting, unheard of or still just an idea.</p>
+        <p class="ring-us" id="trialLine"></p>
+      </div>
+      <form id="weldForm" novalidate>
+        <h3>Your weld</h3>
+        <label for="wFirst">First name<input id="wFirst" name="first" autocomplete="given-name" maxlength="255" required></label>
+        <label for="wLast">Last name<input id="wLast" name="last" autocomplete="family-name" maxlength="255" required></label>
+        <label for="wPhone">Phone<input id="wPhone" name="phone" type="tel" autocomplete="tel" maxlength="20" required></label>
+        <label for="wMail">Email<input id="wMail" name="email" type="email" autocomplete="email" maxlength="255" required></label>
+        <label for="wCo">Company name<input id="wCo" name="company" autocomplete="organization" maxlength="255" required></label>
+        <label for="wSite">Website <em>(optional)</em><input id="wSite" name="website" inputmode="url" autocomplete="url" maxlength="255"></label>
+        <label for="wReq" class="wide">Describe your requirements<textarea id="wReq" name="need" rows="4" placeholder="Material, size, thickness and the joint you need welded" required></textarea></label>
+        <label for="wRate">Production rate per hour <em>(if known)</em><input id="wRate" name="rate" maxlength="255" placeholder="e.g. 40 parts"></label>
+        <label for="wBead">Weld bead required <em>(if known)</em><input id="wBead" name="bead" maxlength="255" placeholder="e.g. 5 mm fillet"></label>
+        <label for="wWhen" class="wide">Delivery schedule <em>(if known)</em><input id="wWhen" name="when" maxlength="255"></label>
+        <label for="wAddr" class="wide">Company address <em>(optional)</em><textarea id="wAddr" name="address" rows="2" autocomplete="street-address"></textarea></label>
+        <p class="small wide">Have drawings? You can email them right after you send this, or <a href="https://forms.zohopublic.com/nikitengineers/form/BOOKONLINEthewelder/formperma/9YOdDXzpI6DvA9yONxiwdBzJW0WWIhSYS9Z5fdBHNFs" target="_blank" rel="noopener">use our upload form instead</a>.</p>
+        <div class="wide terms"><b>Terms and conditions</b>
+          <p>All the information/data submitted will be handled under standard privacy norms. Any data that is not satisfying the required process will be further mentioned to be re-submitted. All the above process of welds will be done under automation only. Change of prices due to uncertainty of pre &amp; post weld process will be applicable. The acceptance of such job will be solely dependent on our management policies.</p>
+          <label class="agree" for="wOk"><input type="checkbox" id="wOk" name="terms" value="yes" required>I accept the terms and conditions.</label></div>
+        <p class="err wide" id="wErr" role="alert" hidden></p>
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <button class="btn wide" id="wSend" type="submit">Prepare booking email</button>
+        <p class="small wide" id="wNote">Opens your email app, addressed to pradeep@nikit.tech.</p>
+        <div class="ready wide" id="wReady" role="status" tabindex="-1" hidden></div>
+      </form>
+    </div>
+  </div></section>
+
   <section class="band yellow" id="why"><div class="in">
     <h2>One platform philosophy.</h2>
     <div class="why" id="whyGrid">
@@ -174,7 +210,7 @@
   <a class="logo" href="#home" aria-label="Nikit home"><img src="img/logo-dark.png" width="640" height="192" alt="nikit"></a>
   <p>Precision. Automation. Intelligence.<br>Nikit Engineers, Bengaluru, India</p>
   <nav aria-label="Footer">
-    <a href="#applications">Applications</a><a href="#systems">Systems</a><a href="#datacentre">Data centre</a><a href="#bess">BESS</a><a href="#company">Company</a><a href="#contact">Contact</a>
+    <a href="#applications">Applications</a><a href="#systems">Systems</a><a href="#datacentre">Data centre</a><a href="#bess">BESS</a><a href="#free-weld">Book a free weld</a><a href="#company">Company</a><a href="#contact">Contact</a>
     <a href="https://nikitengineers.in" target="_blank" rel="noopener">nikitengineers.in</a><a href="https://machinedata.ai" target="_blank" rel="noopener">MachineData.ai</a><a href="https://www.youtube.com/@Nikitengineers" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/company/nikitengineers-india" target="_blank" rel="noopener">LinkedIn</a>
   </nav>
   <small>© 2026 Nikit Engineers. All rights reserved.</small>
