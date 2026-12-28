@@ -271,7 +271,7 @@ function catalogue(el, items, fits) {
 
 /* ---------- contact ---------- */
 const copyBtn = (v, l) => `<button class="copy" type="button" data-copy="${esc(v)}" aria-label="Copy ${esc(l)}">Copy</button>`;
-$("lines").innerHTML = LINES.map(([k, v], i) => `<div><dt>${k}</dt><dd>${esc(v.replace(/ – /g, "–").replace(" · ", ", "))}</dd>${i < 3 ? copyBtn(v, k.toLowerCase()) : ""}</div>`).join("");
+$("lines").innerHTML = LINES.map(([k, v], i) => `<div><dt>${k}</dt><dd>${esc(v.replace(/ – /g, "–").replace(" · ", ", "))}</dd>${i < 2 ? copyBtn(v, k.toLowerCase()) : ""}</div>`).join("");
 $("centres").innerHTML = CENTRES.map(([n, , e], i) => `<li><div><b>${esc(n)} experience centre${i ? "" : ", HQ"}</b><span>${esc(e)}</span></div>${copyBtn(e, n + " email")}</li>`).join("");
 $("fApp").innerHTML = `<option value="">Not sure yet</option>` + A.map(a => `<option value="${a.s}">${esc(a.n)}</option>`).join("");
 $("fMach").innerHTML = `<option value="">Not sure yet</option>` + S.map(x => `<option value="${x.s}">${esc(x.c)}: ${esc(x.n)}</option>`).join("");
@@ -302,7 +302,7 @@ function desk({ form, send, note, ready, err, key, label, noun, check, write }) 
     ready.focus({ preventScroll: true }); ready.scrollIntoView({ block: "nearest" }); });
   return save;
 }
-const line = k => (LINES.find(l => l[0] === k) || [])[1], dial = n => `<a href="tel:${n.replace(/\s/g, "")}">${esc(n)}</a>`, callUs = () => { const a = line("India"), b = line("International"); return a && b ? `${dial(a)} (India) or ${dial(b)} (international)` : ""; }, mailOk = m => /^\S+@\S+\.\S+$/.test(m.trim());
+const line = k => (LINES.find(l => l[0] === k) || [])[1], dial = n => `<a href="tel:${n.replace(/\s/g, "")}">${esc(n)}</a>`, callUs = () => { const p = line("Phone"); return p ? dial(p) : ""; }, mailOk = m => /^\S+@\S+\.\S+$/.test(m.trim());
 {
   const save = desk({ form: $("form"), send: $("send"), note: $("sendNote"), ready: $("ready"), err: $("err"), key: "nikit-enquiry", label: ["Send enquiry", "Prepare enquiry email"], noun: "enquiry",
     check: d => !d.name.trim() ? ["fName", "Add your name so we know who to reply to."] : !mailOk(d.email) ? ["fMail", "Enter a full email address, such as name@company.com."] : null,
