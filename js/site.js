@@ -271,7 +271,7 @@ function catalogue(el, items, fits) {
 
 /* ---------- contact ---------- */
 const copyBtn = (v, l) => `<button class="copy" type="button" data-copy="${esc(v)}" aria-label="Copy ${esc(l)}">Copy</button>`;
-$("lines").innerHTML = LINES.map(([k, v], i) => `<div><dt>${k}</dt><dd>${esc(v.replace(/ – /g, "–").replace(" · ", ", "))}</dd>${i < 4 ? copyBtn(v, k.toLowerCase()) : ""}</div>`).join("");
+$("lines").innerHTML = LINES.map(([k, v], i) => `<div><dt>${k}</dt><dd>${esc(v.replace(/ – /g, "–").replace(" · ", ", "))}</dd>${i < 3 ? copyBtn(v, k.toLowerCase()) : ""}</div>`).join("");
 $("centres").innerHTML = CENTRES.map(([n, , e], i) => `<li><div><b>${esc(n)} experience centre${i ? "" : ", HQ"}</b><span>${esc(e)}</span></div>${copyBtn(e, n + " email")}</li>`).join("");
 $("fApp").innerHTML = `<option value="">Not sure yet</option>` + A.map(a => `<option value="${a.s}">${esc(a.n)}</option>`).join("");
 $("fMach").innerHTML = `<option value="">Not sure yet</option>` + S.map(x => `<option value="${x.s}">${esc(x.c)}: ${esc(x.n)}</option>`).join("");
@@ -302,19 +302,19 @@ function desk({ form, send, note, ready, err, key, label, noun, check, write }) 
     ready.focus({ preventScroll: true }); ready.scrollIntoView({ block: "nearest" }); });
   return save;
 }
-const line = k => (LINES.find(l => l[0] === k) || [])[1], dial = n => `<a href="tel:${n.replace(/\s/g, "")}">${esc(n)}</a>`, mailOk = m => /^\S+@\S+\.\S+$/.test(m.trim());
+const line = k => (LINES.find(l => l[0] === k) || [])[1], dial = n => `<a href="tel:${n.replace(/\s/g, "")}">${esc(n)}</a>`, callUs = () => { const a = line("India"), b = line("International"); return a && b ? `${dial(a)} (India) or ${dial(b)} (international)` : ""; }, mailOk = m => /^\S+@\S+\.\S+$/.test(m.trim());
 {
   const save = desk({ form: $("form"), send: $("send"), note: $("sendNote"), ready: $("ready"), err: $("err"), key: "nikit-enquiry", label: ["Send enquiry", "Prepare enquiry email"], noun: "enquiry",
     check: d => !d.name.trim() ? ["fName", "Add your name so we know who to reply to."] : !mailOk(d.email) ? ["fMail", "Enter a full email address, such as name@company.com."] : null,
-    write: d => { const app = d.app ? AP[d.app].n : "Not sure yet", mach = d.machine ? SY[d.machine].n : "Not sure yet", sales = line("Sales");
+    write: d => { const app = d.app ? AP[d.app].n : "Not sure yet", mach = d.machine ? SY[d.machine].n : "Not sure yet", call = callUs();
       return { name: d.name.trim(), subject: `Enquiry: ${d.app ? app : "application"}${d.machine ? " / " + SY[d.machine].c : ""}`,
         fields: { name: d.name.trim(), email: d.email.trim(), company: d.company || "-", country: d.country || "-", application: app, machine: mach, message: d.msg || "-" },
         body: `Name: ${d.name}\nCompany: ${d.company || "-"}\nEmail: ${d.email}\nCountry: ${d.country || "-"}\nApplication: ${app}\nMachine: ${mach}\n\n${d.msg || ""}`,
-        more: sales ? ` In a hurry? Call sales on ${dial(sales)}.` : "" }; } });
+        more: call ? ` In a hurry? Call ${call}.` : "" }; } });
   document.addEventListener("click", e => { const m = e.target.closest("[data-mach]"), a = e.target.closest("[data-app]"); if (m) $("fMach").value = m.dataset.mach; if (a) $("fApp").value = a.dataset.app; if (m || a) save(); });
 }
 { /* free weld: the same questions as the "Book Weld Services" form on nikitengineers.in */
-  const trials = line("Trials"); if (trials) $("trialLine").innerHTML = `Rather talk it through? Call the trials team on ${dial(trials)}.`;
+  const call = callUs(); if (call) $("trialLine").innerHTML = `Rather talk it through? Call ${call}.`;
   $("demoJoint").innerHTML = joint([["Root", ""], ["Fill", ""], ["Cap", ""], ["Purge gas", ""]]).svg; once.observe($("demoJoint"));
   desk({ form: $("weldForm"), send: $("wSend"), note: $("wNote"), ready: $("wReady"), err: $("wErr"), key: "nikit-free-weld", label: ["Book my free weld", "Prepare booking email"], noun: "booking",
     check: d => !d.first.trim() ? ["wFirst", "Add your first name."] : !d.last.trim() ? ["wLast", "Add your last name."] : (d.phone.match(/\d/g) || []).length < 7 ? ["wPhone", "Enter a full phone number, with the country code if you're outside India."]
