@@ -55,7 +55,7 @@ const SENDER={key:"4bc56bbd-7ea5-4fbd-a43f-783379306a81",url:"https://api.web3fo
 /* the free weld pop-up: opens this many seconds after the page loads, once per visit,
    and stays away for quietDays after someone has sent a booking or an enquiry. seconds:0 turns it off. */
 const POPUP={seconds:15,quietDays:30};
-const LINES=[["Email",INBOX],["Phone","+1 3203177757"],["Hours","Mon – Sat · 9:30 AM – 6 PM IST"],["Address","Nikit Technologies Inc, 4633 Coit Road, Unit 330, Frisco, Texas 75035, USA"],["R&amp;D Centre &amp; Factory","Bangalore, India"],["Experience Centres","Americas, Europe, Australia, Africa & Asia"]];
+const LINES=[["Email",INBOX],["Phone","+1 3203177757"],["Hours","Mon – Sat · 9:30 AM – 6 PM IST"],["Address","4633 Coit Road, Unit 330, Frisco, Texas 75035, USA"],["R&amp;D Centre &amp; Factory","Bangalore, India"],["Experience Centres","Americas, Europe, Australia, Africa & Asia"]];
 const CENTRES=[["India","Experience Centre · HQ","marketing@nikitengineers.in"],["American","Experience Centre","usmw@nikitengineers.in"],["European","Experience Centre","nikit@nikitengineers.in"],["Australian","Experience Centre","info@acerobotics.com.au"],["Mexican","Experience Centre","asalinas@regiomyt.com"],["South American","Experience Centre","gchiriboga@chiribogayjara.com"]];
 const PHOTO={"mpsw-v5":"Pipe-Spool-Welder.webp","mow-v1":"mow-v2.webp"};
 const RENDER=new Set(["mow-v1","mlw"]);

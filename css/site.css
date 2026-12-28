@@ -329,6 +329,8 @@ h1:focus{outline:none}
 .steps li{counter-increment:s;position:relative;padding-left:56px;color:#c3c8ca;line-height:1.45}
 .steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:36px;height:36px;border-radius:50%;background:var(--y);color:var(--k);font-weight:700;display:grid;place-items:center}
 .steps b{display:block;color:var(--w);font-weight:620;font-size:18px}
+.co{margin:0}.co b{display:block;color:var(--w);font-size:clamp(22px,2vw,26px);font-weight:700;line-height:1.2;letter-spacing:-.01em}.co span{display:block;margin-top:6px;color:#9aa1a4;font-size:15px;line-height:1.4}
+.ct .co{margin-top:40px}.co+.lines{margin-top:20px}footer .co+p{margin-top:14px}footer .co~p+p{margin-top:10px}
 .lines{margin-top:40px;border-top:1px solid #2c3133}
 .lines div,.centres li{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:center;border-bottom:1px solid #2c3133;padding:8px 0;min-height:60px}
 .lines div{column-gap:12px}
